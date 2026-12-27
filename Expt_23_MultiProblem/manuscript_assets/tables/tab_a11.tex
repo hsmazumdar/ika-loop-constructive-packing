@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{A11 recalibration (fresh split, seeds 2600--2607, $n=8$ pairs). $F_{\mathrm{cal}}$: controller with eight numeric constants of its rules chosen by a 16-configuration random search on dev problems; $F_{\mathrm{off\_tuned}}$: fixed schedule given the same search budget (the search returned the incumbent, so $F_{\mathrm{off\_tuned}}\equiv F_{\mathrm{off}}$). Means at 20k: $F_{\mathrm{cal}}$ 0.8730/0.8428, $F_{\mathrm{off\_tuned}}$ 0.8935/0.8659, $F_{\mathrm{on}}$ 0.8364/0.7860 (std/hard). $p_t$: Holm-adjusted paired $t$. Pre-specified outcome in both variants and both splits: O-0 (intermediate). $F_{\mathrm{cal}}$ closes 0.64 (std) and 0.71 (hard) of the gap $F_{\mathrm{off\_tuned}}-F_{\mathrm{on}}$ (ratio of means).}
+\label{tab:a11}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccll}
+\toprule
+contrast & variant & mean & 95\% CI & $p_t$ & verdict (fresh) & verdict (old)\\
+\midrule
+D1 $=F_{\mathrm{cal}}-F_{\mathrm{off\_tuned}}$ & std & $-$0.0205 & [$-$0.0270, $-$0.0147] & 0.0005 & opposite & opposite \\
+ & hard & $-$0.0231 & [$-$0.0286, $-$0.0184] & 0.0001 & opposite & opposite \\
+D2 $=F_{\mathrm{off\_tuned}}-F_{\mathrm{on}}$ & std & +0.0570 & [+0.0518, +0.0628] & 2.9e-7 & supported & supported \\
+ & hard & +0.0800 & [+0.0743, +0.0852] & 5.1e-8 & supported & supported \\
+D3 $=F_{\mathrm{cal}}-(\tfrac34F_{\mathrm{on}}+\tfrac14F_{\mathrm{off\_tuned}})$ & std & +0.0223 & [+0.0188, +0.0260] & 1.1e-5 & opposite & opposite \\
+ & hard & +0.0368 & [+0.0316, +0.0425] & 1.1e-5 & opposite & opposite \\
+$F_{\mathrm{cal}}-F_{\mathrm{on}}$ & std & +0.0365 & [+0.0332, +0.0401] & 5.4e-7 & supported & -- \\
+ & hard & +0.0568 & [+0.0511, +0.0635] & 7.0e-7 & supported & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

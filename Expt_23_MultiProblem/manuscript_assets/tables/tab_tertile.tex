@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Near-perfection check (A12b, fresh split, 20k). Problems are split into tertiles of their checkpoint-0 score (before any learning, identical across arms), within each seed. The deficit $G$ and the share $E_{\mathrm{expl}}$ are essentially flat across tertiles. Share of problem instances at or above the reference ($S_1/\mathrm{ref}\ge 1.0$): at most 0.006 in any arm.}
+\label{tab:tertile}
+\begin{tabular}{lcccccc}
+\toprule
+variant & tertile & $F_{\mathrm{off}}$ & $F_{\mathrm{on}}$ & $F_{\mathrm{expl}}$ & $G$ & $E_{\mathrm{expl}}$\\
+\midrule
+std & low & 0.8926 & 0.8399 & 0.8365 & $+$0.0527 & 1.064 \\
+std & mid & 0.8909 & 0.8329 & 0.8328 & $+$0.0579 & 1.002 \\
+std & high & 0.9056 & 0.8467 & 0.8427 & $+$0.0590 & 1.068 \\
+hard & low & 0.8547 & 0.7748 & 0.7687 & $+$0.0799 & 1.076 \\
+hard & mid & 0.8674 & 0.7895 & 0.7847 & $+$0.0779 & 1.062 \\
+hard & high & 0.8823 & 0.8075 & 0.7997 & $+$0.0748 & 1.104 \\
+\bottomrule
+\end{tabular}
+\end{table}

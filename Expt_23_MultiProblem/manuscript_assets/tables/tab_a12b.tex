@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{A12b confirmatory contrasts (fresh split, seeds 2900--2907, $n=8$ pairs per variant; predicted sign in brackets). Holm-adjusted $p$ values over the two variants for the paired $t$-test, the exact sign-flip permutation test and the exact Wilcoxon test. Pre-specified verdict on the fresh split: H$_X$ \textsc{exploration confirmed} (both variants; gatekeeping order $G\to C_{\mathrm{expl}}\to C_{\tau}\to C_{\varepsilon}$). The old split gives the same verdict in every row.}
+\label{tab:a12b}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccccll}
+\toprule
+contrast (predicted sign) & variant & mean & 95\% CI & $p_t$ & $p_{\mathrm{perm}}$ & $p_W$ & verdict (fresh) & verdict (old)\\
+\midrule
+$G=F_{\mathrm{off}}-F_{\mathrm{on}}$ ($+$) & std & +0.0565 & [+0.0500, +0.0626] & 1.6e-6 & 0.016 & 0.016 & supported & supported \\
+ & hard & +0.0775 & [+0.0626, +0.0879] & 1.3e-5 & 0.016 & 0.016 & supported & supported \\
+$C_{\mathrm{expl}}=F_{\mathrm{expl}}-\tfrac12(F_{\mathrm{on}}+F_{\mathrm{off}})$ ($-$) & std & $-$0.0308 & [$-$0.0334, $-$0.0278] & 4.0e-7 & 0.016 & 0.016 & supported & supported \\
+ & hard & $-$0.0450 & [$-$0.0526, $-$0.0394] & 6.5e-6 & 0.016 & 0.016 & supported & supported \\
+$C_{\tau}=F_{\tau}-\tfrac12(F_{\mathrm{on}}+F_{\mathrm{off}})$ ($-$) & std & $-$0.0278 & [$-$0.0305, $-$0.0249] & 8.3e-7 & 0.016 & 0.016 & supported & supported \\
+ & hard & $-$0.0422 & [$-$0.0513, $-$0.0360] & 2.6e-5 & 0.016 & 0.016 & supported & supported \\
+$C_{\varepsilon}=F_{\varepsilon}-(\tfrac14F_{\mathrm{on}}+\tfrac34F_{\mathrm{off}})$ ($+$) & std & $-$0.0216 & [$-$0.0244, $-$0.0190] & 3.2e-6 & 0.016 & 0.016 & opposite & opposite \\
+ & hard & $-$0.0139 & [$-$0.0177, $-$0.0100] & 0.0003 & 0.016 & 0.016 & opposite & opposite \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

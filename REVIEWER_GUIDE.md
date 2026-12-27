@@ -141,7 +141,7 @@ Final means at 20,000 episodes: std F 0.900, N 0.876, NM 0.873, R 0.850, RN 0.84
 
 ## What is not established
 
-- The controller-ON result stays negative. A8 does not contrast controller on and off on the same seeds, so "the controller caused the negative result" remains an interpretation of post-hoc D1-D4, not a tested effect.
+- A8 alone does not contrast controller on and off on the same seeds. That contrast is A9, below.
 - Hand rules remain higher than every learner. Search references (beam-64 0.986 / 0.974) are far higher.
 - Only packing is run. The list-program and sliding-tile environments (`src/cs2_programs.py`, `src/cs3_tiles.py`) are unit-tested only; no loop arm was run on them. Other domains named in `DESIGN.md` are not run.
 - Eight streams per arm, one author, author-owned computers, design file dated but not externally registered. Data-swap test, few-shot test, hierarchical bootstrap and a tuned PPO arm were specified or announced and not run.
@@ -190,3 +190,22 @@ The i7 streams are the primary data for seeds 2406-2407 because the i7 was the p
 The manuscript is not in this repository. Regenerating a run is not required to read the saved results, and the launchers do not start a new diagnostic or learning stream.
 
 - Review-response additions (3 October 2026): `Expt_23_MultiProblem/analysis_ctrloff/` also holds the after-the-fact descriptive problem-resampling bootstrap (`analyze_ctrloff_problem_bootstrap.py`, `ctrloff_problem_bootstrap.md/.csv`) and the approximate power / minimum-detectable-effect calculation (`power_mde.py`, `power_mde_output.txt`). Both are outside the A8 decision rule.
+
+## Part C addendum: controller diagnosis, amendments A9 to A12b
+
+Score = fraction of the search reference at 20,000 episodes; 8 seed pairs per variant; F_off = fixed schedule, F_on = controller. E = share of the F_off - F_on deficit that a replay arm reproduces (1 = all of it).
+
+| Amendment | Seeds | Question | Result | Analysis | Streams |
+| --- | --- | --- | --- | --- | --- |
+| A9 | 2400-2407 | Does switching the controller off help on the same seeds? | Yes: +0.0577 std, +0.0816 hard | `analysis_ctrlon/` | `results_ctrlon_i9/` |
+| A10 | 2500-2507 | Exploration knobs or the other knobs? | tau and eps: E = 0.94 std, 1.00 hard; others 0.19, 0.05. Recorded verdict "refuted" because the contrasts were inverted | `analysis_A10/` | `results_A10/` |
+| A11 | tuning 2700-2701, final 2600-2607 | Does recalibration repair it? | Recovers 64% std, 71% hard; still 0.020 to 0.023 below the fixed schedule | `analysis_A11/` | `results_A11_final/`, `results_A11_tune_*` |
+| A12 | 2800-2807 | Sleep interval or learning rate, dream, buffer? | Neither reproduces the deficit (E at most 0.10). Recorded verdict "mixed" | `analysis_A12/` | `results_A12/` |
+| A12b | 2900-2907 | Temperature or uniform exploration? | tau alone: E = 0.99 std, 1.04 hard; eps alone 0.63, 0.43 | `analysis_A12b/` | `results_A12b/` |
+
+- Orientation error: a replay arm adds the controller's knobs to F_off, so a causal knob set pulls the arm down to F_on. A10 was specified the other way round and A12 was designed under that reading. Recorded verdicts are kept; the erratum in `DESIGN.md` was filed before any A12b stream.
+- The A12b prediction for eps (E below 0.25) failed and is reported as failed.
+- `DESIGN_pre_*.md` are the design file as it stood before each later amendment. `DESIGN.md` is append-only.
+- Fresh test problems (indices 1000-1049, `results/refs_fresh/`) are confirmatory from A11 on; the old ones (0-49) are a sensitivity analysis.
+- Re-analysis (needs the stream folders): `src/analyze_ctrlon.py`, `analyze_mech.py`, `analyze_cal.py`, `analyze_a12.py`, `analyze_a12b.py`.
+- `manuscript_assets/` holds the two scripts, the extracted figure data and the generated tables of the manuscript.

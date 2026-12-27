@@ -1,0 +1,7 @@
+{
+    "launched":  "2026-10-05T13:33:49",
+    "launcher_pid":  9312,
+    "cmd":  "scripts\\run_tune_i9_takeover.ps1",
+    "jobs":  "off:06:hard:2700,off:06:hard:2701,cal:07:hard:2700,cal:07:hard:2701,off:08:hard:2700,off:08:hard:2701,cal:09:hard:2700,cal:09:hard:2701,off:10:hard:2700,off:10:hard:2701,cal:11:hard:2700,cal:11:hard:2701,off:12:hard:2700,off:12:hard:2701,cal:13:hard:2700,cal:13:hard:2701,off:14:hard:2700,off:14:hard:2701,cal:15:hard:2700,cal:15:hard:2701,off:15:hard:2700,off:15:hard:2701",
+    "note":  "22 i7 hard jobs moved to i9 (A11 tuning), started by babysit routine; i7 has placeholder files for them"
+}

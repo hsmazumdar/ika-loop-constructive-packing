@@ -2,7 +2,7 @@
 
 Standalone reviewer repository for the packing line of experiments (Expt-1 to Expt-23). It contains the experiment code, unit tests, the saved runs, and the supplementary tables and figures.
 
-Associated manuscript: H. S. Mazumdar, "An information-knowledge-application loop with consolidated memory: a single-domain controlled study on constructive packing" (submitted). The manuscript is not included in this repository.
+Associated manuscript (Part C): H. S. Mazumdar, "Why a self-tuning schedule controller hurts a self-improving learner: a pre-specified replay diagnosis traces the loss to exploration temperature" (in preparation for submission). The manuscript is not included in this repository.
 
 Three studies share this repository:
 
@@ -10,13 +10,16 @@ Three studies share this repository:
 | --- | --- | --- |
 | A | `Expt_01` to `Expt_19` | When does memory reduce deliberation? (effort saving from stored arrangements, exact recall, gates, recognizers) |
 | B | `Expt_20` to `Expt_22e` | Continuous learning and memory consolidation for constructive packing (one box at a time, sleep consolidation, learned value function, under a 14-piece handicap) |
-| C | `Expt_23_MultiProblem` | Multi-problem packing case study of the information -> knowledge -> application loop. Controller-on main run: negative. Post-hoc diagnostics D1-D4. Controller-off confirmation A8 (seeds 2400-2407, 80 streams, standard and hard): confirmed; guided vs random data and consolidation vs plain / compute-matched. Baselines DQN, PPO, hand rule |
+| C | `Expt_23_MultiProblem` | Multi-problem packing case study of the information -> knowledge -> application loop. Controller-on main run: negative. Post-hoc diagnostics D1-D4. Controller-off confirmation A8 (seeds 2400-2407, 80 streams, standard and hard): confirmed; guided vs random data and consolidation vs plain / compute-matched. Baselines DQN, PPO, hand rule. Controller diagnosis A9 to A12b: the controller causes the loss, and its softmax temperature alone reproduces essentially all of it |
+
 ## Read this first
 
 1. [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md): what was measured, what was not, and which run is authoritative, for all parts.
 2. Part A: [supplementary/SUPPLEMENTARY_TABLES.md](supplementary/SUPPLEMENTARY_TABLES.md) (Word: `supplementary/SUPPLEMENTARY_TABLES.docx`) and [supplementary/SUPPLEMENTARY_FIGURES.pdf](supplementary/SUPPLEMENTARY_FIGURES.pdf).
 3. Part B: [Expt_22e_Closure_Analyses/results/20261001_122457_run/report.md](Expt_22e_Closure_Analyses/results/20261001_122457_run/report.md) (paired statistics, multiplicity control, piece-P usage, baseline audit, evaluation-set description, provenance), and the `summary.md` of each authoritative run listed in the guide.
 4. Part C: [Expt_23_MultiProblem/analysis_ctrloff/ctrloff_summary.md](Expt_23_MultiProblem/analysis_ctrloff/ctrloff_summary.md) (A8 controller-off confirmation, 80 streams, standard and hard variants, verdict: confirmed), [Expt_23_MultiProblem/DESIGN.md](Expt_23_MultiProblem/DESIGN.md), and the Part C section of the guide (what Expt-23 is, order of evidence, how to run the tests and re-analyse or rerun A8, where the results are, primary versus replicate data).
+5. Part C, controller diagnosis: `Expt_23_MultiProblem/analysis_ctrlon/` (A9), `analysis_A10/`, `analysis_A11/`, `analysis_A12/`, `analysis_A12b/`, and the A9 to A12b section of the guide. A10 was specified with its contrasts oriented opposite to its hypothesis; read the erratum in `DESIGN.md` (filed with A12b) together with the A10 and A12 verdicts.
+
 Double-click **`run_reviewer.bat`** for a menu. It opens the guide and the supplementary documents, runs unit tests, and can open the Expt-1 packing window. It does not start a new diagnostic or a new learning stream.
 
 ## Launchers
@@ -26,7 +29,7 @@ Double-click **`run_reviewer.bat`** for a menu. It opens the guide and the suppl
 | `run_reviewer.bat` | Menu |
 | `open_tables.bat` | Opens `supplementary/SUPPLEMENTARY_TABLES.docx` |
 | `open_figures.bat` | Opens `supplementary/SUPPLEMENTARY_FIGURES.pdf` |
-| `run_unit_tests.bat` | Pytest for Expt-1 through Expt-22d and Expt-23 (34 tests), then a read-only re-analysis of the saved A8 streams that must reproduce `analysis_ctrloff/` byte for byte. No new scientific run. Part B and Part C suites take several minutes |
+| `run_unit_tests.bat` | Pytest for Expt-1 through Expt-22d and Expt-23 (A9 to A12b tests included), then a read-only re-analysis of the saved A8 streams that must reproduce `analysis_ctrloff/` byte for byte. No new scientific run. Part B and Part C suites take several minutes |
 | `run_expt01_demo.bat` | Opens the Expt-1 packing window |
 
 Smoke, diagnostic and stream commands write a new results folder. They are not on the menu. A new smoke or a rerun is not a replacement for the runs named in `REVIEWER_GUIDE.md`.

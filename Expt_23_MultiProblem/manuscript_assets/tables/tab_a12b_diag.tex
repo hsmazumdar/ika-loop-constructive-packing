@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{A12b process diagnostics (mean over 8 seeds per arm). Top-choice agreement: fraction of training decisions with more than one candidate in which the sampled placement equals the policy's greedy top choice. Acting $\tau$: realised softmax temperature. Dream-continuation $\tau=1.5\max(\tau,0.3)$ (learner code). Across the 40 streams of a variant, agreement in blocks 10--19 correlates with the fresh 20k score at $r=+0.922$ (std) and $+0.975$ (hard); descriptive only, both share a cause.}
+\label{tab:a12bdiag}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llccccc}
+\toprule
+variant & quantity & $F_{\mathrm{off}}$ & $F_{\mathrm{on}}$ & $F_{\mathrm{expl}}$ & $F_{\tau}$ & $F_{\varepsilon}$\\
+\midrule
+std & top-choice agreement, blocks 10--19 & 0.695 & 0.155 & 0.102 & 0.118 & 0.557 \\
+ & acting $\tau$ in block 19 & 0.250 & 0.721 & 0.840 & 0.840 & 0.250 \\
+ & dream-continuation $\tau$ in block 19 & 0.450 & 1.082 & 1.261 & 1.261 & 0.450 \\
+ & sleeps per stream & 100 & 61 & 100 & 100 & 100 \\
+\midrule
+hard & top-choice agreement, blocks 10--19 & 0.800 & 0.212 & 0.165 & 0.183 & 0.687 \\
+ & acting $\tau$ in block 19 & 0.250 & 1.036 & 1.088 & 1.088 & 0.250 \\
+ & dream-continuation $\tau$ in block 19 & 0.450 & 1.563 & 1.633 & 1.633 & 0.450 \\
+ & sleeps per stream & 100 & 61 & 100 & 100 & 100 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

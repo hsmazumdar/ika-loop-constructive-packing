@@ -1,0 +1,10 @@
+{
+    "cal_idx":  5,
+    "off_idx":  0,
+    "launcher_pid":  10564,
+    "cmd":  "scripts\\run_final_i9.ps1",
+    "n_streams":  80,
+    "seeds":  "2600-2607",
+    "launched":  "2026-10-05T16:21:21",
+    "note":  "A11 final launch; dual eval old+fresh"
+}

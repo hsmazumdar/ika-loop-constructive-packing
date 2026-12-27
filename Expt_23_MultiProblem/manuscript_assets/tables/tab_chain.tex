@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Diagnosis chain. Each replay arm is the controller-off learner $F_{\mathrm{off}}$ with the listed knob(s) replaced by the controller's per-block mean trajectory; all other knobs keep their $F_{\mathrm{off}}$ values. $E_X=(F_{\mathrm{off}}-F_X)/(F_{\mathrm{off}}-F_{\mathrm{on}})$ is the share of the deficit the arm reproduces (1 = the whole deficit, 0 = none); 95\% joint percentile bootstrap over seeds (10{,}000 resamples). A10 and A12 reported $R_X=1-E_X$; the values here are the same estimates re-expressed (interval end points swapped). A10 used the main-run trajectory table (seeds 2300--2307), A12 and A12b the A10 controller-on table (seeds 2500--2507).}
+\label{tab:chain}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llllcccc}
+\toprule
+ & & & & \multicolumn{2}{c}{std} & \multicolumn{2}{c}{hard}\\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Exp. & arm & controller knobs replayed & split & $E$ & 95\% CI & $E$ & 95\% CI\\
+\midrule
+A10 & $F_{\mathrm{expl}}$ & $\tau$, $\varepsilon$ & old & 0.941 & [0.897, 0.986] & 0.998 & [0.958, 1.043] \\
+A10 & $F_{\mathrm{rest}}$ & lr, dream, sleep\_every, stm & old & 0.193 & [0.121, 0.260] & 0.046 & [$-$0.032, 0.122] \\
+A12 & $F_{\mathrm{sleep}}$ & sleep\_every & fresh & 0.105 & [0.053, 0.154] & $-$0.011 & [$-$0.059, 0.034] \\
+A12 & $F_{\mathrm{rest3}}$ & lr, dream, stm & fresh & $-$0.026 & [$-$0.121, 0.063] & $-$0.026 & [$-$0.067, 0.017] \\
+A12b & $F_{\mathrm{expl}}$ & $\tau$, $\varepsilon$ & fresh & 1.044 & [0.997, 1.105] & 1.080 & [0.974, 1.327] \\
+A12b & $F_{\tau}$ & $\tau$ & fresh & 0.992 & [0.947, 1.042] & 1.044 & [0.917, 1.313] \\
+A12b & $F_{\varepsilon}$ & $\varepsilon$ & fresh & 0.633 & [0.590, 0.680] & 0.429 & [0.373, 0.519] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
