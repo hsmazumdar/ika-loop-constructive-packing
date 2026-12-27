@@ -1,0 +1,18 @@
+{
+ "updated": "2026-10-05 20:31:01",
+ "done": 80,
+ "total": 80,
+ "per_arm_variant": {
+  "F_cal/std": 8,
+  "F_cal/hard": 8,
+  "F_off_tuned/std": 8,
+  "F_off_tuned/hard": 8,
+  "F_on/std": 8,
+  "F_on/hard": 8,
+  "F_off/std": 8,
+  "F_off/hard": 8,
+  "N/std": 8,
+  "N/hard": 8
+ },
+ "main_pid": 5552
+}

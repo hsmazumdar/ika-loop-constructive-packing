@@ -1,0 +1,112 @@
+10-03 19:21:17 START Fon std s2400
+10-03 19:21:17 START Fon std s2401
+10-03 19:21:17 START Fon std s2402
+10-03 19:21:17 START Fon std s2403
+10-03 19:21:17 START Fon std s2404
+10-03 19:21:17 START Fon std s2405
+10-03 19:21:17 START Fon std s2406
+10-03 19:21:17 START Fon std s2407
+10-03 19:21:17 START Fon hard s2400
+10-03 19:21:17 START Fon hard s2401
+10-03 19:21:17 START Fon hard s2402
+10-03 19:21:17 START Fon hard s2403
+10-03 19:21:17 START Fon hard s2404
+10-03 19:21:17 START Fon hard s2405
+10-03 19:21:17 START Fon hard s2406
+10-03 19:21:17 START Fon hard s2407
+10-03 19:21:45 [Fon hard capped_nat s2407] ep 0 heldout S1/free 0.6775 27s concepts 0 tau 2.00
+10-03 19:21:46 [Fon hard capped_nat s2400] ep 0 heldout S1/free 0.6686 28s concepts 0 tau 2.00
+10-03 19:21:46 [Fon hard capped_nat s2405] ep 0 heldout S1/free 0.6668 29s concepts 0 tau 2.00
+10-03 19:21:46 [Fon hard capped_nat s2401] ep 0 heldout S1/free 0.6660 29s concepts 0 tau 2.00
+10-03 19:21:46 [Fon hard capped_nat s2402] ep 0 heldout S1/free 0.6738 29s concepts 0 tau 2.00
+10-03 19:21:47 [Fon hard capped_nat s2404] ep 0 heldout S1/free 0.6723 29s concepts 0 tau 2.00
+10-03 19:21:47 [Fon hard capped_nat s2406] ep 0 heldout S1/free 0.6702 30s concepts 0 tau 2.00
+10-03 19:21:48 [Fon hard capped_nat s2403] ep 0 heldout S1/free 0.6734 31s concepts 0 tau 2.00
+10-03 19:22:41 [Fon std capped_nat s2407] ep 0 heldout S1/free 0.7065 84s concepts 0 tau 2.00
+10-03 19:22:46 [Fon std capped_nat s2400] ep 0 heldout S1/free 0.6973 89s concepts 0 tau 2.00
+10-03 19:22:47 [Fon std capped_nat s2405] ep 0 heldout S1/free 0.6887 90s concepts 0 tau 2.00
+10-03 19:22:47 [Fon std capped_nat s2404] ep 0 heldout S1/free 0.7022 90s concepts 0 tau 2.00
+10-03 19:22:48 [Fon std capped_nat s2402] ep 0 heldout S1/free 0.6987 91s concepts 0 tau 2.00
+10-03 19:22:49 [Fon std capped_nat s2401] ep 0 heldout S1/free 0.6889 92s concepts 0 tau 2.00
+10-03 19:22:50 [Fon std capped_nat s2406] ep 0 heldout S1/free 0.6954 93s concepts 0 tau 2.00
+10-03 19:22:51 [Fon std capped_nat s2403] ep 0 heldout S1/free 0.6955 94s concepts 0 tau 2.00
+10-03 19:23:41 [Fon hard capped_nat s2407] ep 1000 heldout S1/free 0.6652 144s concepts 0 tau 2.00
+10-03 19:23:42 [Fon hard capped_nat s2400] ep 1000 heldout S1/free 0.6645 145s concepts 0 tau 2.00
+10-03 19:23:43 [Fon hard capped_nat s2401] ep 1000 heldout S1/free 0.6676 146s concepts 0 tau 2.00
+10-03 19:23:44 [Fon hard capped_nat s2406] ep 1000 heldout S1/free 0.6761 146s concepts 0 tau 2.00
+10-03 19:23:44 [Fon hard capped_nat s2402] ep 1000 heldout S1/free 0.6630 147s concepts 0 tau 2.00
+10-03 19:23:46 [Fon hard capped_nat s2404] ep 1000 heldout S1/free 0.6665 149s concepts 0 tau 2.00
+10-03 19:23:47 [Fon hard capped_nat s2405] ep 1000 heldout S1/free 0.6575 149s concepts 0 tau 2.00
+10-03 19:23:47 [Fon hard capped_nat s2403] ep 1000 heldout S1/free 0.6760 150s concepts 0 tau 2.00
+10-03 19:25:26 [Fon hard capped_nat s2402] ep 2000 heldout S1/free 0.6916 248s concepts 1 tau 1.76
+10-03 19:25:26 [Fon hard capped_nat s2407] ep 2000 heldout S1/free 0.6817 248s concepts 2 tau 1.76
+10-03 19:25:26 [Fon hard capped_nat s2406] ep 2000 heldout S1/free 0.6981 249s concepts 1 tau 1.94
+10-03 19:25:27 [Fon hard capped_nat s2400] ep 2000 heldout S1/free 0.6952 250s concepts 3 tau 1.76
+10-03 19:25:28 [Fon hard capped_nat s2401] ep 2000 heldout S1/free 0.6888 251s concepts 1 tau 1.76
+10-03 19:25:28 [Fon hard capped_nat s2405] ep 2000 heldout S1/free 0.6862 251s concepts 0 tau 1.76
+10-03 19:25:29 [Fon hard capped_nat s2403] ep 2000 heldout S1/free 0.7002 251s concepts 0 tau 1.76
+10-03 19:25:30 [Fon hard capped_nat s2404] ep 2000 heldout S1/free 0.6968 253s concepts 1 tau 1.76
+10-03 19:27:49 [Fon std capped_nat s2404] ep 1000 heldout S1/free 0.7347 392s concepts 0 tau 2.00
+10-03 19:27:51 [Fon std capped_nat s2402] ep 1000 heldout S1/free 0.7238 394s concepts 0 tau 2.00
+10-03 19:27:51 [Fon std capped_nat s2405] ep 1000 heldout S1/free 0.7060 394s concepts 0 tau 2.00
+10-03 19:27:53 [Fon std capped_nat s2406] ep 1000 heldout S1/free 0.7387 395s concepts 0 tau 2.00
+10-03 19:27:54 [Fon std capped_nat s2403] ep 1000 heldout S1/free 0.7363 397s concepts 0 tau 2.00
+10-03 19:27:54 [Fon std capped_nat s2407] ep 1000 heldout S1/free 0.7274 397s concepts 0 tau 2.00
+10-03 19:27:58 [Fon std capped_nat s2400] ep 1000 heldout S1/free 0.7183 401s concepts 0 tau 2.00
+10-03 19:28:01 [Fon std capped_nat s2401] ep 1000 heldout S1/free 0.7248 404s concepts 0 tau 2.00
+10-03 19:29:23 [Fon hard capped_nat s2402] ep 5000 heldout S1/free 0.6949 486s concepts 10 tau 1.20
+10-03 19:29:24 [Fon hard capped_nat s2405] ep 5000 heldout S1/free 0.6908 487s concepts 16 tau 1.20
+10-03 19:29:26 [Fon hard capped_nat s2407] ep 5000 heldout S1/free 0.6924 489s concepts 17 tau 1.20
+10-03 19:29:27 [Fon hard capped_nat s2400] ep 5000 heldout S1/free 0.6889 490s concepts 8 tau 1.20
+10-03 19:29:29 [Fon hard capped_nat s2401] ep 5000 heldout S1/free 0.6913 492s concepts 36 tau 1.20
+10-03 19:29:31 [Fon hard capped_nat s2403] ep 5000 heldout S1/free 0.6972 493s concepts 20 tau 1.20
+10-03 19:29:31 [Fon hard capped_nat s2404] ep 5000 heldout S1/free 0.6950 494s concepts 16 tau 1.20
+10-03 19:29:32 [Fon hard capped_nat s2406] ep 5000 heldout S1/free 0.6908 495s concepts 35 tau 1.32
+10-03 19:32:26 [Fon std capped_nat s2405] ep 2000 heldout S1/free 0.7329 669s concepts 8 tau 1.76
+10-03 19:32:28 [Fon std capped_nat s2404] ep 2000 heldout S1/free 0.7511 671s concepts 4 tau 1.76
+10-03 19:32:31 [Fon std capped_nat s2402] ep 2000 heldout S1/free 0.7400 674s concepts 4 tau 1.76
+10-03 19:32:32 [Fon std capped_nat s2403] ep 2000 heldout S1/free 0.7522 675s concepts 5 tau 1.76
+10-03 19:32:33 [Fon std capped_nat s2406] ep 2000 heldout S1/free 0.7456 676s concepts 4 tau 1.94
+10-03 19:32:38 [Fon std capped_nat s2407] ep 2000 heldout S1/free 0.7484 681s concepts 1 tau 1.76
+10-03 19:32:43 [Fon std capped_nat s2400] ep 2000 heldout S1/free 0.7492 686s concepts 2 tau 1.76
+10-03 19:32:49 [Fon std capped_nat s2401] ep 2000 heldout S1/free 0.7474 692s concepts 4 tau 1.76
+10-03 19:35:28 [Fon hard capped_nat s2402] ep 10000 heldout S1/free 0.6924 851s concepts 13 tau 0.70
+10-03 19:35:33 [Fon hard capped_nat s2400] ep 10000 heldout S1/free 0.6954 856s concepts 22 tau 0.89
+10-03 19:35:33 [Fon hard capped_nat s2405] ep 10000 heldout S1/free 0.6880 856s concepts 37 tau 0.98
+10-03 19:35:37 [Fon hard capped_nat s2404] ep 10000 heldout S1/free 0.6905 860s concepts 37 tau 0.98
+10-03 19:35:43 [Fon hard capped_nat s2407] ep 10000 heldout S1/free 0.6893 866s concepts 64 tau 1.08
+10-03 19:35:47 [Fon hard capped_nat s2403] ep 10000 heldout S1/free 0.6959 870s concepts 32 tau 1.25
+10-03 19:35:53 [Fon hard capped_nat s2401] ep 10000 heldout S1/free 0.6895 876s concepts 106 tau 1.37
+10-03 19:36:08 [Fon hard capped_nat s2406] ep 10000 heldout S1/free 0.6916 891s concepts 91 tau 1.75
+10-03 19:43:15 [Fon std capped_nat s2405] ep 5000 heldout S1/free 0.7481 1318s concepts 16 tau 1.20
+10-03 19:43:19 [Fon std capped_nat s2402] ep 5000 heldout S1/free 0.7508 1322s concepts 37 tau 1.20
+10-03 19:43:22 [Fon std capped_nat s2404] ep 5000 heldout S1/free 0.7494 1325s concepts 23 tau 1.32
+10-03 19:43:26 [Fon std capped_nat s2403] ep 5000 heldout S1/free 0.7509 1329s concepts 23 tau 1.32
+10-03 19:43:38 [Fon std capped_nat s2400] ep 5000 heldout S1/free 0.7518 1341s concepts 45 tau 1.20
+10-03 19:43:41 [Fon std capped_nat s2401] ep 5000 heldout S1/free 0.7556 1344s concepts 15 tau 1.32
+10-03 19:43:43 [Fon std capped_nat s2407] ep 5000 heldout S1/free 0.7527 1346s concepts 19 tau 1.68
+10-03 19:44:02 [Fon std capped_nat s2406] ep 5000 heldout S1/free 0.7511 1365s concepts 27 tau 1.85
+10-03 19:48:00 DONE Fon hard s2402 1602s
+10-03 19:48:21 DONE Fon hard s2400 1623s
+10-03 19:48:22 DONE Fon hard s2404 1624s
+10-03 19:49:00 DONE Fon hard s2405 1662s
+10-03 19:49:04 DONE Fon hard s2403 1666s
+10-03 19:49:22 DONE Fon hard s2407 1685s
+10-03 19:49:33 DONE Fon hard s2401 1695s
+10-03 19:51:21 DONE Fon hard s2406 1804s
+10-03 19:56:10 [Fon std capped_nat s2405] ep 10000 heldout S1/free 0.7593 2093s concepts 42 tau 0.63
+10-03 19:56:29 [Fon std capped_nat s2402] ep 10000 heldout S1/free 0.7525 2112s concepts 24 tau 1.13
+10-03 19:57:04 [Fon std capped_nat s2400] ep 10000 heldout S1/free 0.7550 2147s concepts 48 tau 1.08
+10-03 19:57:10 [Fon std capped_nat s2404] ep 10000 heldout S1/free 0.7578 2153s concepts 35 tau 1.51
+10-03 19:57:11 [Fon std capped_nat s2401] ep 10000 heldout S1/free 0.7590 2153s concepts 30 tau 1.08
+10-03 19:57:27 [Fon std capped_nat s2403] ep 10000 heldout S1/free 0.7550 2170s concepts 23 tau 1.75
+10-03 19:58:26 [Fon std capped_nat s2407] ep 10000 heldout S1/free 0.7650 2229s concepts 43 tau 1.75
+10-03 19:58:38 [Fon std capped_nat s2406] ep 10000 heldout S1/free 0.7574 2241s concepts 26 tau 1.51
+10-03 20:15:43 DONE Fon std s2405 3265s
+10-03 20:17:32 DONE Fon std s2400 3375s
+10-03 20:19:33 DONE Fon std s2401 3495s
+10-03 20:20:06 DONE Fon std s2402 3528s
+10-03 20:20:15 DONE Fon std s2404 3537s
+10-03 20:21:48 DONE Fon std s2403 3631s
+10-03 20:22:39 DONE Fon std s2407 3682s
+10-03 20:22:52 DONE Fon std s2406 3695s

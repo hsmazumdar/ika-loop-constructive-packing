@@ -1,0 +1,16 @@
+{
+ "updated": "2026-10-05 10:26:06",
+ "done": 64,
+ "total": 64,
+ "per_arm_variant": {
+  "F_off/std": 8,
+  "F_off/hard": 8,
+  "F_on/std": 8,
+  "F_on/hard": 8,
+  "F_expl/std": 8,
+  "F_expl/hard": 8,
+  "F_rest/std": 8,
+  "F_rest/hard": 8
+ },
+ "main_pid": 4604
+}

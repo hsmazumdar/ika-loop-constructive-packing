@@ -1,0 +1,26 @@
+[
+ {
+  "machine": "i9Win10",
+  "node": "i9Win10",
+  "python": "3.12.4",
+  "numpy": "2.0.0",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 20,
+  "amendment": "A11-tuning",
+  "configs_sha256": "b776de1b712119f46fa326b4cc8b20e819595c43877400467734aa24eb104def",
+  "run_tune_sha256": "b71e77f29e1a2777",
+  "n_jobs": 64,
+  "nw": 16,
+  "n_ep": 20000,
+  "ckpts": [
+   0,
+   5000,
+   10000,
+   20000
+  ],
+  "started": "2026-10-05 10:29:51",
+  "cmd": "src\\run_tune.py run --out results_A11_tune_i9 --machine i9Win10 --assign a11_assignment.json --who i9 --nw 16",
+  "main_pid": 17976
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "machine": "i9Win10",
+  "node": "i9Win10",
+  "python": "3.12.4",
+  "numpy": "2.0.0",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 20,
+  "amendment": "A12",
+  "tables_sha256": "e55101ddaf87c5b8f3caef6be17f2fb71d59720759002599e21c682294b30738",
+  "run_a12_sha256": "e940f252fa9f708c",
+  "seeds": [
+   2800,
+   2801,
+   2802,
+   2803,
+   2804,
+   2805,
+   2806,
+   2807
+  ],
+  "arms": [
+   "F_off",
+   "F_on",
+   "F_sleep",
+   "F_rest3"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "started": "2026-10-06 06:50:15",
+  "cmd": "src\\run_a12.py run --out results_A12 --machine i9Win10 --seeds 2800-2807 --nw 16",
+  "main_pid": 18784
+ },
+ {
+  "machine": "i9Win10",
+  "node": "i9Win10",
+  "python": "3.12.4",
+  "numpy": "2.0.0",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 20,
+  "amendment": "A12",
+  "tables_sha256": "e55101ddaf87c5b8f3caef6be17f2fb71d59720759002599e21c682294b30738",
+  "run_a12_sha256": "e940f252fa9f708c",
+  "seeds": [
+   2800,
+   2801,
+   2802,
+   2803,
+   2804,
+   2805,
+   2806,
+   2807
+  ],
+  "arms": [
+   "F_off",
+   "F_on",
+   "F_sleep",
+   "F_rest3"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "started": "2026-10-06 07:06:06",
+  "cmd": "src\\run_a12.py run --out results_A12 --machine i9Win10 --seeds 2800-2807 --nw 16",
+  "main_pid": 22600
+ }
+]

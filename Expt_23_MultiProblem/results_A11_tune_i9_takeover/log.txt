@@ -1,0 +1,109 @@
+10-05 13:33:50 START off:06:hard:2700 pid 17904
+10-05 13:33:50 START cal:07:hard:2700 pid 16180
+10-05 13:33:50 START cal:07:hard:2701 pid 3220
+10-05 13:33:50 START off:08:hard:2700 pid 3228
+10-05 13:33:50 START off:08:hard:2701 pid 19540
+10-05 13:33:50 START cal:09:hard:2700 pid 20984
+10-05 13:33:50 START cal:09:hard:2701 pid 1416
+10-05 13:33:50 START off:10:hard:2700 pid 19908
+10-05 13:33:50 START off:10:hard:2701 pid 17720
+10-05 13:33:50 START cal:11:hard:2700 pid 15792
+10-05 13:33:50 START cal:11:hard:2701 pid 17132
+10-05 13:33:50 START off:12:hard:2700 pid 4752
+10-05 13:33:50 START off:12:hard:2701 pid 5400
+10-05 13:33:50 START cal:13:hard:2700 pid 13872
+10-05 13:33:50 START cal:13:hard:2701 pid 20848
+10-05 13:33:59 [off:06:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 8s concepts 0 tau 2.00
+10-05 13:33:59 [off:08:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 8s concepts 0 tau 2.00
+10-05 13:33:59 [off:12:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:13:hard:2701] [T_cal hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:09:hard:2701] [T_cal hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:07:hard:2700] [T_cal hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:07:hard:2701] [T_cal hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [off:10:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [off:10:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [off:06:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [off:08:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:11:hard:2701] [T_cal hard capped_nat s2701] ep 0 heldout S1/free 0.6910 9s concepts 0 tau 2.00
+10-05 13:33:59 [off:12:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:11:hard:2700] [T_cal hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:13:hard:2700] [T_cal hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:33:59 [cal:09:hard:2700] [T_cal hard capped_nat s2700] ep 0 heldout S1/free 0.6917 9s concepts 0 tau 2.00
+10-05 13:38:59 [off:12:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.7080 309s concepts 15 tau 1.14
+10-05 13:39:08 [off:12:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.6966 318s concepts 30 tau 1.14
+10-05 13:39:25 [off:10:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.6904 334s concepts 29 tau 1.33
+10-05 13:39:27 [off:10:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.6969 337s concepts 51 tau 1.33
+10-05 13:39:44 [cal:13:hard:2701] [T_cal hard capped_nat s2701] ep 5000 heldout S1/free 0.6901 354s concepts 8 tau 0.75
+10-05 13:39:53 [cal:09:hard:2701] [T_cal hard capped_nat s2701] ep 5000 heldout S1/free 0.6923 363s concepts 9 tau 1.53
+10-05 13:39:56 [cal:13:hard:2700] [T_cal hard capped_nat s2700] ep 5000 heldout S1/free 0.7031 366s concepts 10 tau 0.75
+10-05 13:39:59 [cal:07:hard:2701] [T_cal hard capped_nat s2701] ep 5000 heldout S1/free 0.7001 369s concepts 11 tau 1.52
+10-05 13:40:00 [cal:11:hard:2700] [T_cal hard capped_nat s2700] ep 5000 heldout S1/free 0.6932 370s concepts 14 tau 1.24
+10-05 13:40:02 [cal:09:hard:2700] [T_cal hard capped_nat s2700] ep 5000 heldout S1/free 0.7037 372s concepts 21 tau 1.53
+10-05 13:40:02 [cal:11:hard:2701] [T_cal hard capped_nat s2701] ep 5000 heldout S1/free 0.6953 372s concepts 13 tau 1.24
+10-05 13:40:02 [cal:07:hard:2700] [T_cal hard capped_nat s2700] ep 5000 heldout S1/free 0.7093 372s concepts 14 tau 1.52
+10-05 13:40:46 [off:08:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.7045 416s concepts 11 tau 1.00
+10-05 13:40:49 [off:06:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.6958 419s concepts 10 tau 1.08
+10-05 13:40:52 [off:06:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.6972 422s concepts 19 tau 1.08
+10-05 13:40:53 [off:08:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.7003 422s concepts 19 tau 1.00
+10-05 13:43:56 [off:12:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.6998 605s concepts 41 tau 1.14
+10-05 13:44:12 [off:12:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.6880 622s concepts 50 tau 1.14
+10-05 13:44:45 [off:10:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.7021 655s concepts 30 tau 0.60
+10-05 13:44:50 [off:10:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.7006 660s concepts 45 tau 0.60
+10-05 13:45:03 [cal:13:hard:2701] [T_cal hard capped_nat s2701] ep 10000 heldout S1/free 0.7092 673s concepts 33 tau 0.47
+10-05 13:45:27 [cal:11:hard:2700] [T_cal hard capped_nat s2700] ep 10000 heldout S1/free 0.6998 697s concepts 46 tau 1.02
+10-05 13:45:33 [cal:11:hard:2701] [T_cal hard capped_nat s2701] ep 10000 heldout S1/free 0.6940 702s concepts 34 tau 1.02
+10-05 13:45:33 [cal:09:hard:2701] [T_cal hard capped_nat s2701] ep 10000 heldout S1/free 0.6897 703s concepts 36 tau 1.38
+10-05 13:45:42 [cal:07:hard:2701] [T_cal hard capped_nat s2701] ep 10000 heldout S1/free 0.7072 711s concepts 33 tau 1.29
+10-05 13:45:45 [cal:07:hard:2700] [T_cal hard capped_nat s2700] ep 10000 heldout S1/free 0.7006 715s concepts 19 tau 1.25
+10-05 13:45:51 [cal:13:hard:2700] [T_cal hard capped_nat s2700] ep 10000 heldout S1/free 0.7076 721s concepts 36 tau 1.28
+10-05 13:45:52 [cal:09:hard:2700] [T_cal hard capped_nat s2700] ep 10000 heldout S1/free 0.7023 722s concepts 42 tau 1.65
+10-05 13:47:29 [off:06:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.6961 819s concepts 55 tau 1.08
+10-05 13:47:29 [off:06:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.7047 819s concepts 42 tau 1.08
+10-05 13:47:34 [off:08:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.7171 824s concepts 37 tau 0.37
+10-05 13:47:40 [off:08:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.7129 830s concepts 58 tau 0.37
+10-05 13:53:43 DONE off:12:hard:2700 1193s dev_score 0.7104
+10-05 13:53:44 START off:14:hard:2700 pid 11000
+10-05 13:53:52 [off:14:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 8s concepts 0 tau 2.00
+10-05 13:54:00 DONE off:12:hard:2701 1209s dev_score 0.6971
+10-05 13:54:00 START off:14:hard:2701 pid 13972
+10-05 13:54:08 [off:14:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 8s concepts 0 tau 2.00
+10-05 13:55:48 DONE off:10:hard:2701 1317s dev_score 0.7287
+10-05 13:55:48 START cal:15:hard:2700 pid 5280
+10-05 13:55:56 [cal:15:hard:2700] [T_cal hard capped_nat s2700] ep 0 heldout S1/free 0.6917 8s concepts 0 tau 2.00
+10-05 13:56:01 DONE off:10:hard:2700 1330s dev_score 0.7520
+10-05 13:56:01 START cal:15:hard:2701 pid 7356
+10-05 13:56:01 DONE cal:13:hard:2701 1331s dev_score 0.7507
+10-05 13:56:02 START off:15:hard:2700 pid 1480
+10-05 13:56:09 [cal:15:hard:2701] [T_cal hard capped_nat s2701] ep 0 heldout S1/free 0.6910 8s concepts 0 tau 2.00
+10-05 13:56:10 [off:15:hard:2700] [T_off hard capped_nat s2700] ep 0 heldout S1/free 0.6917 8s concepts 0 tau 2.00
+10-05 13:57:02 DONE cal:11:hard:2701 1392s dev_score 0.7166
+10-05 13:57:03 START off:15:hard:2701 pid 8808
+10-05 13:57:05 DONE cal:07:hard:2700 1395s dev_score 0.7141
+10-05 13:57:10 DONE cal:09:hard:2701 1400s dev_score 0.7144
+10-05 13:57:11 [off:15:hard:2701] [T_off hard capped_nat s2701] ep 0 heldout S1/free 0.6910 8s concepts 0 tau 2.00
+10-05 13:57:13 DONE cal:07:hard:2701 1403s dev_score 0.7101
+10-05 13:57:49 DONE cal:09:hard:2700 1439s dev_score 0.7175
+10-05 13:57:51 DONE cal:11:hard:2700 1440s dev_score 0.7104
+10-05 13:58:45 [off:14:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.7016 301s concepts 22 tau 1.32
+10-05 13:59:00 [off:14:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.7020 300s concepts 31 tau 1.32
+10-05 13:59:47 DONE off:06:hard:2701 1557s dev_score 0.7058
+10-05 13:59:52 DONE off:06:hard:2700 1562s dev_score 0.7145
+10-05 14:00:35 [cal:15:hard:2700] [T_cal hard capped_nat s2700] ep 5000 heldout S1/free 0.7008 287s concepts 19 tau 1.07
+10-05 14:00:37 DONE cal:13:hard:2700 1607s dev_score 0.7079
+10-05 14:00:44 [cal:15:hard:2701] [T_cal hard capped_nat s2701] ep 5000 heldout S1/free 0.6956 283s concepts 12 tau 0.93
+10-05 14:00:55 DONE off:08:hard:2700 1624s dev_score 0.7750
+10-05 14:00:58 DONE off:08:hard:2701 1627s dev_score 0.7695
+10-05 14:01:15 [off:15:hard:2700] [T_off hard capped_nat s2700] ep 5000 heldout S1/free 0.6973 313s concepts 15 tau 1.27
+10-05 14:01:48 [off:15:hard:2701] [T_off hard capped_nat s2701] ep 5000 heldout S1/free 0.7021 286s concepts 14 tau 1.27
+10-05 14:02:15 [off:14:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.7098 511s concepts 37 tau 0.95
+10-05 14:02:24 [off:14:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.7007 504s concepts 50 tau 0.95
+10-05 14:03:51 [cal:15:hard:2701] [T_cal hard capped_nat s2701] ep 10000 heldout S1/free 0.7023 470s concepts 42 tau 0.79
+10-05 14:04:03 [cal:15:hard:2700] [T_cal hard capped_nat s2700] ep 10000 heldout S1/free 0.7008 495s concepts 37 tau 1.31
+10-05 14:05:10 [off:15:hard:2700] [T_off hard capped_nat s2700] ep 10000 heldout S1/free 0.7020 549s concepts 30 tau 0.63
+10-05 14:05:46 [off:15:hard:2701] [T_off hard capped_nat s2701] ep 10000 heldout S1/free 0.6968 523s concepts 19 tau 0.63
+10-05 14:08:41 DONE off:14:hard:2700 897s dev_score 0.7292
+10-05 14:08:55 DONE off:14:hard:2701 894s dev_score 0.7383
+10-05 14:10:46 DONE cal:15:hard:2701 885s dev_score 0.7162
+10-05 14:12:51 DONE off:15:hard:2700 1010s dev_score 0.7179
+10-05 14:12:53 DONE cal:15:hard:2700 1025s dev_score 0.7103
+10-05 14:13:26 DONE off:15:hard:2701 983s dev_score 0.7260

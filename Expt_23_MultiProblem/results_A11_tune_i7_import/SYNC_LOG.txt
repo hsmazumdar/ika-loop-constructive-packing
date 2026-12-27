@@ -1,0 +1,1 @@
+2026-10-05T14:40 imported final i7 batch: 42/42 real i7 tuning streams present, SHA-256 verified against SHA256SUMS_i7_42.txt (13 new this sync). A11 tuning complete: i9 64 + i9_takeover 22 + i7 import 42 = 128.

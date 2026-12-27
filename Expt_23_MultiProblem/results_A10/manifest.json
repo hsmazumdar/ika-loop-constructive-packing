@@ -1,0 +1,35 @@
+[
+ {
+  "machine": "i9Win10",
+  "node": "i9Win10",
+  "python": "3.12.4",
+  "numpy": "2.0.0",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 20,
+  "amendment": "A10",
+  "tables_sha256": "f49178fe96c91db9bd536f20f33d5c4c84169e98ad7b33ce2d11587c3a227f7c",
+  "run_mech_sha256": "1e7d5235a1e56e9f",
+  "seeds": [
+   2500,
+   2501,
+   2502,
+   2503,
+   2504,
+   2505,
+   2506,
+   2507
+  ],
+  "arms": [
+   "F_off",
+   "F_on",
+   "F_expl",
+   "F_rest"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "started": "2026-10-05 07:08:14",
+  "cmd": "src\\run_mech.py run --out results_A10 --machine i9Win10 --seeds 2500-2507 --nw 16",
+  "main_pid": 4604
+ }
+]

@@ -1,0 +1,509 @@
+10-06 06:50:15 START F_off std s2800 pid 24572
+10-06 06:50:15 START F_on std s2800 pid 3432
+10-06 06:50:15 START F_sleep std s2800 pid 26392
+10-06 06:50:15 START F_rest3 std s2800 pid 6460
+10-06 06:50:15 START F_off std s2801 pid 11480
+10-06 06:50:15 START F_on std s2801 pid 20108
+10-06 06:50:15 START F_sleep std s2801 pid 1372
+10-06 06:50:15 START F_rest3 std s2801 pid 6164
+10-06 06:50:15 START F_off std s2802 pid 18844
+10-06 06:50:15 START F_on std s2802 pid 7356
+10-06 06:50:15 START F_sleep std s2802 pid 11956
+10-06 06:50:15 START F_rest3 std s2802 pid 11832
+10-06 06:50:15 START F_off std s2803 pid 6772
+10-06 06:50:15 START F_on std s2803 pid 14716
+10-06 06:50:15 START F_sleep std s2803 pid 7508
+10-06 06:50:15 START F_rest3 std s2803 pid 9316
+10-06 06:53:01 [F_rest3 std capped_nat s2801] ep 0 heldout S1/free 0.7000 166s concepts 0 tau 2.00
+10-06 06:53:02 [F_off std capped_nat s2801] ep 0 heldout S1/free 0.7000 167s concepts 0 tau 2.00
+10-06 06:53:03 [F_on std capped_nat s2801] ep 0 heldout S1/free 0.7000 168s concepts 0 tau 2.00
+10-06 06:53:03 [F_sleep std capped_nat s2801] ep 0 heldout S1/free 0.7000 168s concepts 0 tau 2.00
+10-06 06:53:05 [F_off std capped_nat s2800] ep 0 heldout S1/free 0.6888 170s concepts 0 tau 2.00
+10-06 06:53:06 [F_on std capped_nat s2800] ep 0 heldout S1/free 0.6888 171s concepts 0 tau 2.00
+10-06 06:53:07 [F_rest3 std capped_nat s2800] ep 0 heldout S1/free 0.6888 172s concepts 0 tau 2.00
+10-06 06:53:08 [F_off std capped_nat s2803] ep 0 heldout S1/free 0.6909 172s concepts 0 tau 2.00
+10-06 06:53:08 [F_on std capped_nat s2803] ep 0 heldout S1/free 0.6909 173s concepts 0 tau 2.00
+10-06 06:53:09 [F_rest3 std capped_nat s2803] ep 0 heldout S1/free 0.6909 173s concepts 0 tau 2.00
+10-06 06:53:10 [F_sleep std capped_nat s2800] ep 0 heldout S1/free 0.6888 175s concepts 0 tau 2.00
+10-06 06:53:11 [F_sleep std capped_nat s2803] ep 0 heldout S1/free 0.6909 176s concepts 0 tau 2.00
+10-06 06:53:14 [F_sleep std capped_nat s2802] ep 0 heldout S1/free 0.6944 178s concepts 0 tau 2.00
+10-06 06:53:14 [F_on std capped_nat s2802] ep 0 heldout S1/free 0.6944 179s concepts 0 tau 2.00
+10-06 06:53:15 [F_off std capped_nat s2802] ep 0 heldout S1/free 0.6944 179s concepts 0 tau 2.00
+10-06 06:53:17 [F_rest3 std capped_nat s2802] ep 0 heldout S1/free 0.6944 182s concepts 0 tau 2.00
+10-06 06:58:58 [F_off std capped_nat s2801] ep 1000 heldout S1/free 0.7335 523s concepts 0 tau 1.65
+10-06 06:58:59 [F_rest3 std capped_nat s2801] ep 1000 heldout S1/free 0.7335 523s concepts 0 tau 1.65
+10-06 06:59:01 [F_sleep std capped_nat s2801] ep 1000 heldout S1/free 0.7335 525s concepts 0 tau 1.65
+10-06 06:59:01 [F_on std capped_nat s2801] ep 1000 heldout S1/free 0.7323 526s concepts 0 tau 2.00
+10-06 06:59:11 [F_off std capped_nat s2803] ep 1000 heldout S1/free 0.7384 536s concepts 0 tau 1.65
+10-06 06:59:16 [F_off std capped_nat s2800] ep 1000 heldout S1/free 0.7221 540s concepts 0 tau 1.65
+10-06 06:59:17 [F_on std capped_nat s2803] ep 1000 heldout S1/free 0.7370 541s concepts 0 tau 2.00
+10-06 06:59:17 [F_on std capped_nat s2800] ep 1000 heldout S1/free 0.7293 542s concepts 0 tau 2.00
+10-06 06:59:20 [F_sleep std capped_nat s2803] ep 1000 heldout S1/free 0.7384 545s concepts 0 tau 1.65
+10-06 06:59:22 [F_rest3 std capped_nat s2800] ep 1000 heldout S1/free 0.7221 547s concepts 0 tau 1.65
+10-06 06:59:22 [F_rest3 std capped_nat s2803] ep 1000 heldout S1/free 0.7384 547s concepts 0 tau 1.65
+10-06 06:59:23 [F_sleep std capped_nat s2800] ep 1000 heldout S1/free 0.7221 548s concepts 0 tau 1.65
+10-06 06:59:30 [F_sleep std capped_nat s2802] ep 1000 heldout S1/free 0.7220 555s concepts 0 tau 1.65
+10-06 06:59:31 [F_on std capped_nat s2802] ep 1000 heldout S1/free 0.7316 556s concepts 0 tau 2.00
+10-06 06:59:35 [F_off std capped_nat s2802] ep 1000 heldout S1/free 0.7220 559s concepts 0 tau 1.65
+10-06 06:59:37 [F_rest3 std capped_nat s2802] ep 1000 heldout S1/free 0.7220 561s concepts 0 tau 1.65
+10-06 07:04:43 [F_off std capped_nat s2801] ep 2000 heldout S1/free 0.7442 868s concepts 3 tau 1.30
+10-06 07:04:45 [F_sleep std capped_nat s2801] ep 2000 heldout S1/free 0.7442 869s concepts 3 tau 1.30
+10-06 07:04:46 [F_rest3 std capped_nat s2801] ep 2000 heldout S1/free 0.7442 870s concepts 3 tau 1.30
+10-06 07:04:55 [F_off std capped_nat s2803] ep 2000 heldout S1/free 0.7463 879s concepts 1 tau 1.30
+10-06 07:05:03 [F_on std capped_nat s2801] ep 2000 heldout S1/free 0.7477 888s concepts 1 tau 1.76
+10-06 07:05:08 [F_off std capped_nat s2800] ep 2000 heldout S1/free 0.7397 892s concepts 0 tau 1.30
+10-06 07:05:08 [F_on std capped_nat s2803] ep 2000 heldout S1/free 0.7477 893s concepts 3 tau 1.76
+10-06 07:05:10 [F_sleep std capped_nat s2803] ep 2000 heldout S1/free 0.7463 895s concepts 1 tau 1.30
+10-06 07:05:13 [F_sleep std capped_nat s2800] ep 2000 heldout S1/free 0.7397 897s concepts 0 tau 1.30
+10-06 07:05:13 [F_rest3 std capped_nat s2803] ep 2000 heldout S1/free 0.7463 897s concepts 1 tau 1.30
+10-06 07:05:15 [F_on std capped_nat s2800] ep 2000 heldout S1/free 0.7454 900s concepts 3 tau 1.76
+10-06 07:05:16 [F_rest3 std capped_nat s2800] ep 2000 heldout S1/free 0.7397 901s concepts 0 tau 1.30
+10-06 07:05:23 [F_sleep std capped_nat s2802] ep 2000 heldout S1/free 0.7448 907s concepts 4 tau 1.30
+10-06 07:06:06 START F_off std s2800 pid 25068
+10-06 07:06:06 START F_on std s2800 pid 13844
+10-06 07:06:06 START F_sleep std s2800 pid 23424
+10-06 07:06:06 START F_rest3 std s2800 pid 25932
+10-06 07:06:07 START F_off std s2801 pid 16764
+10-06 07:06:07 START F_on std s2801 pid 21852
+10-06 07:06:07 START F_sleep std s2801 pid 14952
+10-06 07:06:07 START F_rest3 std s2801 pid 5176
+10-06 07:06:07 START F_off std s2802 pid 19592
+10-06 07:06:07 START F_on std s2802 pid 14820
+10-06 07:06:07 START F_sleep std s2802 pid 24004
+10-06 07:06:07 START F_rest3 std s2802 pid 8020
+10-06 07:06:07 START F_off std s2803 pid 24592
+10-06 07:06:07 START F_on std s2803 pid 22888
+10-06 07:06:07 START F_sleep std s2803 pid 22832
+10-06 07:06:07 START F_rest3 std s2803 pid 16540
+10-06 07:08:48 [F_on std capped_nat s2801] ep 0 heldout S1/free 0.7000 161s concepts 0 tau 2.00
+10-06 07:08:50 [F_sleep std capped_nat s2801] ep 0 heldout S1/free 0.7000 163s concepts 0 tau 2.00
+10-06 07:08:51 [F_off std capped_nat s2801] ep 0 heldout S1/free 0.7000 164s concepts 0 tau 2.00
+10-06 07:08:52 [F_rest3 std capped_nat s2801] ep 0 heldout S1/free 0.7000 165s concepts 0 tau 2.00
+10-06 07:08:53 [F_rest3 std capped_nat s2800] ep 0 heldout S1/free 0.6888 167s concepts 0 tau 2.00
+10-06 07:08:54 [F_off std capped_nat s2800] ep 0 heldout S1/free 0.6888 168s concepts 0 tau 2.00
+10-06 07:08:55 [F_off std capped_nat s2803] ep 0 heldout S1/free 0.6909 168s concepts 0 tau 2.00
+10-06 07:08:56 [F_sleep std capped_nat s2803] ep 0 heldout S1/free 0.6909 169s concepts 0 tau 2.00
+10-06 07:08:56 [F_sleep std capped_nat s2800] ep 0 heldout S1/free 0.6888 169s concepts 0 tau 2.00
+10-06 07:08:56 [F_rest3 std capped_nat s2803] ep 0 heldout S1/free 0.6909 169s concepts 0 tau 2.00
+10-06 07:08:56 [F_on std capped_nat s2800] ep 0 heldout S1/free 0.6888 170s concepts 0 tau 2.00
+10-06 07:08:57 [F_on std capped_nat s2803] ep 0 heldout S1/free 0.6909 170s concepts 0 tau 2.00
+10-06 07:09:01 [F_rest3 std capped_nat s2802] ep 0 heldout S1/free 0.6944 174s concepts 0 tau 2.00
+10-06 07:09:01 [F_on std capped_nat s2802] ep 0 heldout S1/free 0.6944 174s concepts 0 tau 2.00
+10-06 07:09:01 [F_off std capped_nat s2802] ep 0 heldout S1/free 0.6944 174s concepts 0 tau 2.00
+10-06 07:09:03 [F_sleep std capped_nat s2802] ep 0 heldout S1/free 0.6944 177s concepts 0 tau 2.00
+10-06 07:14:46 [F_sleep std capped_nat s2801] ep 1000 heldout S1/free 0.7335 519s concepts 0 tau 1.65
+10-06 07:14:49 [F_on std capped_nat s2801] ep 1000 heldout S1/free 0.7323 522s concepts 0 tau 2.00
+10-06 07:14:51 [F_off std capped_nat s2801] ep 1000 heldout S1/free 0.7335 525s concepts 0 tau 1.65
+10-06 07:14:54 [F_rest3 std capped_nat s2801] ep 1000 heldout S1/free 0.7335 527s concepts 0 tau 1.65
+10-06 07:15:00 [F_rest3 std capped_nat s2803] ep 1000 heldout S1/free 0.7384 534s concepts 0 tau 1.65
+10-06 07:15:01 [F_sleep std capped_nat s2803] ep 1000 heldout S1/free 0.7384 535s concepts 0 tau 1.65
+10-06 07:15:04 [F_rest3 std capped_nat s2800] ep 1000 heldout S1/free 0.7221 537s concepts 0 tau 1.65
+10-06 07:15:05 [F_off std capped_nat s2803] ep 1000 heldout S1/free 0.7384 538s concepts 0 tau 1.65
+10-06 07:15:07 [F_on std capped_nat s2803] ep 1000 heldout S1/free 0.7370 541s concepts 0 tau 2.00
+10-06 07:15:10 [F_off std capped_nat s2800] ep 1000 heldout S1/free 0.7221 544s concepts 0 tau 1.65
+10-06 07:15:13 [F_sleep std capped_nat s2800] ep 1000 heldout S1/free 0.7221 546s concepts 0 tau 1.65
+10-06 07:15:13 [F_on std capped_nat s2800] ep 1000 heldout S1/free 0.7293 547s concepts 0 tau 2.00
+10-06 07:15:15 [F_on std capped_nat s2802] ep 1000 heldout S1/free 0.7316 548s concepts 0 tau 2.00
+10-06 07:15:17 [F_off std capped_nat s2802] ep 1000 heldout S1/free 0.7220 551s concepts 0 tau 1.65
+10-06 07:15:19 [F_rest3 std capped_nat s2802] ep 1000 heldout S1/free 0.7220 553s concepts 0 tau 1.65
+10-06 07:15:20 [F_sleep std capped_nat s2802] ep 1000 heldout S1/free 0.7220 553s concepts 0 tau 1.65
+10-06 07:20:16 [F_sleep std capped_nat s2801] ep 2000 heldout S1/free 0.7442 850s concepts 3 tau 1.30
+10-06 07:20:28 [F_off std capped_nat s2801] ep 2000 heldout S1/free 0.7442 862s concepts 3 tau 1.30
+10-06 07:20:30 [F_rest3 std capped_nat s2801] ep 2000 heldout S1/free 0.7442 863s concepts 3 tau 1.30
+10-06 07:20:31 [F_sleep std capped_nat s2803] ep 2000 heldout S1/free 0.7463 864s concepts 1 tau 1.30
+10-06 07:20:31 [F_rest3 std capped_nat s2803] ep 2000 heldout S1/free 0.7463 865s concepts 1 tau 1.30
+10-06 07:20:39 [F_rest3 std capped_nat s2800] ep 2000 heldout S1/free 0.7397 872s concepts 0 tau 1.30
+10-06 07:20:39 [F_on std capped_nat s2801] ep 2000 heldout S1/free 0.7477 873s concepts 1 tau 1.76
+10-06 07:20:41 [F_off std capped_nat s2803] ep 2000 heldout S1/free 0.7463 874s concepts 1 tau 1.30
+10-06 07:20:52 [F_sleep std capped_nat s2800] ep 2000 heldout S1/free 0.7397 886s concepts 0 tau 1.30
+10-06 07:20:53 [F_on std capped_nat s2803] ep 2000 heldout S1/free 0.7477 886s concepts 3 tau 1.76
+10-06 07:20:54 [F_off std capped_nat s2802] ep 2000 heldout S1/free 0.7448 887s concepts 4 tau 1.30
+10-06 07:20:55 [F_rest3 std capped_nat s2802] ep 2000 heldout S1/free 0.7448 888s concepts 4 tau 1.30
+10-06 07:20:55 [F_off std capped_nat s2800] ep 2000 heldout S1/free 0.7397 889s concepts 0 tau 1.30
+10-06 07:20:59 [F_on std capped_nat s2802] ep 2000 heldout S1/free 0.7500 892s concepts 1 tau 1.76
+10-06 07:21:00 [F_sleep std capped_nat s2802] ep 2000 heldout S1/free 0.7448 893s concepts 4 tau 1.30
+10-06 07:21:01 [F_on std capped_nat s2800] ep 2000 heldout S1/free 0.7454 895s concepts 3 tau 1.76
+10-06 07:31:26 [F_rest3 std capped_nat s2801] ep 5000 heldout S1/free 0.7450 1519s concepts 9 tau 0.25
+10-06 07:31:34 [F_sleep std capped_nat s2801] ep 5000 heldout S1/free 0.7496 1528s concepts 8 tau 0.25
+10-06 07:31:36 [F_rest3 std capped_nat s2803] ep 5000 heldout S1/free 0.7429 1530s concepts 13 tau 0.25
+10-06 07:31:48 [F_off std capped_nat s2801] ep 5000 heldout S1/free 0.7515 1541s concepts 11 tau 0.25
+10-06 07:31:52 [F_rest3 std capped_nat s2800] ep 5000 heldout S1/free 0.7512 1545s concepts 7 tau 0.25
+10-06 07:31:53 [F_sleep std capped_nat s2803] ep 5000 heldout S1/free 0.7567 1546s concepts 8 tau 0.25
+10-06 07:31:57 [F_rest3 std capped_nat s2802] ep 5000 heldout S1/free 0.7502 1550s concepts 7 tau 0.25
+10-06 07:32:09 [F_off std capped_nat s2803] ep 5000 heldout S1/free 0.7546 1562s concepts 9 tau 0.25
+10-06 07:32:17 [F_sleep std capped_nat s2800] ep 5000 heldout S1/free 0.7503 1570s concepts 26 tau 0.25
+10-06 07:32:24 [F_off std capped_nat s2802] ep 5000 heldout S1/free 0.7529 1578s concepts 7 tau 0.25
+10-06 07:32:26 [F_on std capped_nat s2801] ep 5000 heldout S1/free 0.7542 1580s concepts 15 tau 1.32
+10-06 07:32:26 [F_sleep std capped_nat s2802] ep 5000 heldout S1/free 0.7593 1580s concepts 9 tau 0.25
+10-06 07:32:28 [F_on std capped_nat s2803] ep 5000 heldout S1/free 0.7528 1581s concepts 29 tau 1.53
+10-06 07:32:30 [F_on std capped_nat s2802] ep 5000 heldout S1/free 0.7501 1583s concepts 22 tau 1.32
+10-06 07:32:31 [F_off std capped_nat s2800] ep 5000 heldout S1/free 0.7497 1585s concepts 16 tau 0.25
+10-06 07:32:36 [F_on std capped_nat s2800] ep 5000 heldout S1/free 0.7476 1589s concepts 9 tau 1.20
+10-06 07:47:47 [F_rest3 std capped_nat s2801] ep 10000 heldout S1/free 0.7822 2501s concepts 33 tau 0.25
+10-06 07:47:48 [F_rest3 std capped_nat s2803] ep 10000 heldout S1/free 0.7826 2502s concepts 64 tau 0.25
+10-06 07:47:51 [F_rest3 std capped_nat s2802] ep 10000 heldout S1/free 0.7837 2504s concepts 30 tau 0.25
+10-06 07:47:55 [F_rest3 std capped_nat s2800] ep 10000 heldout S1/free 0.7810 2508s concepts 28 tau 0.25
+10-06 07:48:29 [F_sleep std capped_nat s2801] ep 10000 heldout S1/free 0.7779 2542s concepts 75 tau 0.25
+10-06 07:48:30 [F_sleep std capped_nat s2803] ep 10000 heldout S1/free 0.7743 2543s concepts 82 tau 0.25
+10-06 07:48:47 [F_off std capped_nat s2803] ep 10000 heldout S1/free 0.7747 2560s concepts 62 tau 0.25
+10-06 07:48:47 [F_off std capped_nat s2801] ep 10000 heldout S1/free 0.7882 2560s concepts 30 tau 0.25
+10-06 07:48:59 [F_sleep std capped_nat s2800] ep 10000 heldout S1/free 0.7775 2573s concepts 50 tau 0.25
+10-06 07:49:08 [F_off std capped_nat s2802] ep 10000 heldout S1/free 0.7781 2581s concepts 65 tau 0.25
+10-06 07:49:09 [F_sleep std capped_nat s2802] ep 10000 heldout S1/free 0.7756 2583s concepts 40 tau 0.25
+10-06 07:49:12 [F_on std capped_nat s2801] ep 10000 heldout S1/free 0.7569 2586s concepts 57 tau 1.25
+10-06 07:49:40 [F_on std capped_nat s2802] ep 10000 heldout S1/free 0.7621 2613s concepts 41 tau 0.98
+10-06 07:49:40 [F_off std capped_nat s2800] ep 10000 heldout S1/free 0.7873 2614s concepts 39 tau 0.25
+10-06 07:49:49 [F_on std capped_nat s2800] ep 10000 heldout S1/free 0.7565 2623s concepts 19 tau 1.08
+10-06 07:50:47 [F_on std capped_nat s2803] ep 10000 heldout S1/free 0.7550 2680s concepts 56 tau 1.13
+10-06 08:20:19 DONE F_rest3 std s2803 4452s
+10-06 08:20:20 START F_off std s2804 pid 6372
+10-06 08:21:15 DONE F_sleep std s2801 4508s
+10-06 08:21:15 DONE F_sleep std s2803 4509s
+10-06 08:21:16 START F_on std s2804 pid 26456
+10-06 08:21:16 START F_sleep std s2804 pid 19940
+10-06 08:21:20 DONE F_on std s2802 4513s
+10-06 08:21:21 START F_rest3 std s2804 pid 7272
+10-06 08:21:23 DONE F_rest3 std s2802 4516s
+10-06 08:21:23 START F_off std s2805 pid 16908
+10-06 08:21:28 DONE F_off std s2803 4521s
+10-06 08:21:29 START F_on std s2805 pid 19280
+10-06 08:21:31 DONE F_rest3 std s2801 4524s
+10-06 08:21:31 START F_sleep std s2805 pid 26504
+10-06 08:21:42 DONE F_sleep std s2802 4535s
+10-06 08:21:43 START F_rest3 std s2805 pid 24224
+10-06 08:22:06 DONE F_sleep std s2800 4559s
+10-06 08:22:06 START F_off std s2806 pid 23848
+10-06 08:22:29 DONE F_rest3 std s2800 4582s
+10-06 08:22:29 START F_on std s2806 pid 23436
+10-06 08:22:39 DONE F_off std s2801 4593s
+10-06 08:22:40 START F_sleep std s2806 pid 20020
+10-06 08:22:43 DONE F_off std s2802 4596s
+10-06 08:22:44 START F_rest3 std s2806 pid 26132
+10-06 08:22:45 [F_off std capped_nat s2804] ep 0 heldout S1/free 0.7063 145s concepts 0 tau 2.00
+10-06 08:23:07 DONE F_on std s2801 4620s
+10-06 08:23:08 START F_off std s2807 pid 17284
+10-06 08:23:26 DONE F_on std s2800 4639s
+10-06 08:23:26 START F_on std s2807 pid 3036
+10-06 08:23:47 [F_on std capped_nat s2804] ep 0 heldout S1/free 0.7063 152s concepts 0 tau 2.00
+10-06 08:23:50 [F_sleep std capped_nat s2804] ep 0 heldout S1/free 0.7063 154s concepts 0 tau 2.00
+10-06 08:23:51 [F_rest3 std capped_nat s2804] ep 0 heldout S1/free 0.7063 150s concepts 0 tau 2.00
+10-06 08:23:54 [F_off std capped_nat s2805] ep 0 heldout S1/free 0.6939 150s concepts 0 tau 2.00
+10-06 08:24:03 [F_on std capped_nat s2805] ep 0 heldout S1/free 0.6939 154s concepts 0 tau 2.00
+10-06 08:24:03 [F_sleep std capped_nat s2805] ep 0 heldout S1/free 0.6939 152s concepts 0 tau 2.00
+10-06 08:24:15 [F_rest3 std capped_nat s2805] ep 0 heldout S1/free 0.6939 152s concepts 0 tau 2.00
+10-06 08:24:33 DONE F_off std s2800 4706s
+10-06 08:24:33 START F_sleep std s2807 pid 21648
+10-06 08:24:44 [F_off std capped_nat s2806] ep 0 heldout S1/free 0.6969 157s concepts 0 tau 2.00
+10-06 08:25:05 [F_on std capped_nat s2806] ep 0 heldout S1/free 0.6969 156s concepts 0 tau 2.00
+10-06 08:25:13 [F_sleep std capped_nat s2806] ep 0 heldout S1/free 0.6969 153s concepts 0 tau 2.00
+10-06 08:25:17 [F_rest3 std capped_nat s2806] ep 0 heldout S1/free 0.6969 154s concepts 0 tau 2.00
+10-06 08:25:25 DONE F_on std s2803 4758s
+10-06 08:25:26 START F_rest3 std s2807 pid 25836
+10-06 08:25:42 [F_off std capped_nat s2807] ep 0 heldout S1/free 0.6782 154s concepts 0 tau 2.00
+10-06 08:25:57 [F_on std capped_nat s2807] ep 0 heldout S1/free 0.6782 150s concepts 0 tau 2.00
+10-06 08:26:56 [F_sleep std capped_nat s2807] ep 0 heldout S1/free 0.6782 142s concepts 0 tau 2.00
+10-06 08:27:44 [F_rest3 std capped_nat s2807] ep 0 heldout S1/free 0.6782 138s concepts 0 tau 2.00
+10-06 08:29:00 [F_off std capped_nat s2804] ep 1000 heldout S1/free 0.7275 520s concepts 0 tau 1.65
+10-06 08:29:55 [F_off std capped_nat s2805] ep 1000 heldout S1/free 0.7228 512s concepts 0 tau 1.65
+10-06 08:30:05 [F_on std capped_nat s2804] ep 1000 heldout S1/free 0.7251 529s concepts 0 tau 2.00
+10-06 08:30:08 [F_sleep std capped_nat s2804] ep 1000 heldout S1/free 0.7275 532s concepts 0 tau 1.65
+10-06 08:30:09 [F_sleep std capped_nat s2805] ep 1000 heldout S1/free 0.7228 518s concepts 0 tau 1.65
+10-06 08:30:10 [F_rest3 std capped_nat s2804] ep 1000 heldout S1/free 0.7275 529s concepts 0 tau 1.65
+10-06 08:30:14 [F_on std capped_nat s2805] ep 1000 heldout S1/free 0.7058 526s concepts 0 tau 2.00
+10-06 08:30:24 [F_rest3 std capped_nat s2805] ep 1000 heldout S1/free 0.7228 521s concepts 0 tau 1.65
+10-06 08:30:49 [F_off std capped_nat s2806] ep 1000 heldout S1/free 0.7349 522s concepts 0 tau 1.65
+10-06 08:31:08 [F_on std capped_nat s2806] ep 1000 heldout S1/free 0.7322 518s concepts 0 tau 2.00
+10-06 08:31:12 [F_sleep std capped_nat s2806] ep 1000 heldout S1/free 0.7349 512s concepts 0 tau 1.65
+10-06 08:31:17 [F_rest3 std capped_nat s2806] ep 1000 heldout S1/free 0.7349 513s concepts 0 tau 1.65
+10-06 08:31:56 [F_off std capped_nat s2807] ep 1000 heldout S1/free 0.7126 528s concepts 0 tau 1.65
+10-06 08:32:15 [F_on std capped_nat s2807] ep 1000 heldout S1/free 0.6959 528s concepts 0 tau 2.00
+10-06 08:33:04 [F_sleep std capped_nat s2807] ep 1000 heldout S1/free 0.7126 511s concepts 0 tau 1.65
+10-06 08:33:46 [F_rest3 std capped_nat s2807] ep 1000 heldout S1/free 0.7126 500s concepts 0 tau 1.65
+10-06 08:34:47 [F_off std capped_nat s2804] ep 2000 heldout S1/free 0.7450 868s concepts 2 tau 1.30
+10-06 08:35:33 [F_off std capped_nat s2805] ep 2000 heldout S1/free 0.7419 850s concepts 5 tau 1.30
+10-06 08:35:48 [F_sleep std capped_nat s2805] ep 2000 heldout S1/free 0.7419 856s concepts 5 tau 1.30
+10-06 08:35:49 [F_sleep std capped_nat s2804] ep 2000 heldout S1/free 0.7450 873s concepts 2 tau 1.30
+10-06 08:35:52 [F_rest3 std capped_nat s2804] ep 2000 heldout S1/free 0.7450 871s concepts 2 tau 1.30
+10-06 08:35:52 [F_on std capped_nat s2804] ep 2000 heldout S1/free 0.7473 877s concepts 6 tau 1.76
+10-06 08:35:57 [F_on std capped_nat s2805] ep 2000 heldout S1/free 0.7438 868s concepts 5 tau 1.76
+10-06 08:36:00 [F_rest3 std capped_nat s2805] ep 2000 heldout S1/free 0.7419 857s concepts 5 tau 1.30
+10-06 08:36:37 [F_off std capped_nat s2806] ep 2000 heldout S1/free 0.7496 871s concepts 4 tau 1.30
+10-06 08:36:43 [F_on std capped_nat s2806] ep 2000 heldout S1/free 0.7450 854s concepts 4 tau 1.76
+10-06 08:36:50 [F_sleep std capped_nat s2806] ep 2000 heldout S1/free 0.7496 850s concepts 4 tau 1.30
+10-06 08:36:57 [F_rest3 std capped_nat s2806] ep 2000 heldout S1/free 0.7496 853s concepts 4 tau 1.30
+10-06 08:37:49 [F_off std capped_nat s2807] ep 2000 heldout S1/free 0.7443 881s concepts 26 tau 1.30
+10-06 08:37:55 [F_on std capped_nat s2807] ep 2000 heldout S1/free 0.7423 869s concepts 5 tau 1.76
+10-06 08:38:41 [F_sleep std capped_nat s2807] ep 2000 heldout S1/free 0.7443 848s concepts 26 tau 1.30
+10-06 08:39:22 [F_rest3 std capped_nat s2807] ep 2000 heldout S1/free 0.7443 836s concepts 26 tau 1.30
+10-06 08:46:14 [F_off std capped_nat s2804] ep 5000 heldout S1/free 0.7538 1555s concepts 23 tau 0.25
+10-06 08:46:54 [F_off std capped_nat s2805] ep 5000 heldout S1/free 0.7526 1531s concepts 12 tau 0.25
+10-06 08:47:02 [F_rest3 std capped_nat s2805] ep 5000 heldout S1/free 0.7458 1519s concepts 58 tau 0.25
+10-06 08:47:10 [F_rest3 std capped_nat s2804] ep 5000 heldout S1/free 0.7493 1549s concepts 24 tau 0.25
+10-06 08:47:18 [F_sleep std capped_nat s2804] ep 5000 heldout S1/free 0.7553 1562s concepts 26 tau 0.25
+10-06 08:47:19 [F_on std capped_nat s2804] ep 5000 heldout S1/free 0.7530 1563s concepts 9 tau 1.20
+10-06 08:47:24 [F_sleep std capped_nat s2805] ep 5000 heldout S1/free 0.7495 1553s concepts 18 tau 0.25
+10-06 08:47:26 [F_on std capped_nat s2805] ep 5000 heldout S1/free 0.7517 1557s concepts 18 tau 1.20
+10-06 08:47:56 [F_rest3 std capped_nat s2806] ep 5000 heldout S1/free 0.7540 1512s concepts 19 tau 0.25
+10-06 08:48:01 [F_sleep std capped_nat s2806] ep 5000 heldout S1/free 0.7549 1521s concepts 9 tau 0.25
+10-06 08:48:16 [F_off std capped_nat s2806] ep 5000 heldout S1/free 0.7500 1569s concepts 12 tau 0.25
+10-06 08:48:21 [F_on std capped_nat s2806] ep 5000 heldout S1/free 0.7500 1552s concepts 45 tau 1.46
+10-06 08:49:07 [F_off std capped_nat s2807] ep 5000 heldout S1/free 0.7541 1559s concepts 42 tau 0.25
+10-06 08:49:17 [F_on std capped_nat s2807] ep 5000 heldout S1/free 0.7482 1551s concepts 9 tau 1.20
+10-06 08:50:02 [F_sleep std capped_nat s2807] ep 5000 heldout S1/free 0.7521 1529s concepts 63 tau 0.25
+10-06 08:50:25 [F_rest3 std capped_nat s2807] ep 5000 heldout S1/free 0.7505 1499s concepts 67 tau 0.25
+10-06 09:03:01 [F_off std capped_nat s2804] ep 10000 heldout S1/free 0.7830 2561s concepts 79 tau 0.25
+10-06 09:03:13 [F_rest3 std capped_nat s2805] ep 10000 heldout S1/free 0.7908 2490s concepts 120 tau 0.25
+10-06 09:03:37 [F_rest3 std capped_nat s2804] ep 10000 heldout S1/free 0.7790 2536s concepts 102 tau 0.25
+10-06 09:03:55 [F_off std capped_nat s2805] ep 10000 heldout S1/free 0.7837 2552s concepts 47 tau 0.25
+10-06 09:03:59 [F_on std capped_nat s2805] ep 10000 heldout S1/free 0.7622 2550s concepts 27 tau 0.98
+10-06 09:04:01 [F_sleep std capped_nat s2804] ep 10000 heldout S1/free 0.7804 2565s concepts 93 tau 0.25
+10-06 09:04:03 [F_rest3 std capped_nat s2806] ep 10000 heldout S1/free 0.7781 2480s concepts 49 tau 0.25
+10-06 09:04:15 [F_on std capped_nat s2804] ep 10000 heldout S1/free 0.7573 2580s concepts 34 tau 1.37
+10-06 09:04:16 [F_sleep std capped_nat s2805] ep 10000 heldout S1/free 0.7785 2565s concepts 64 tau 0.25
+10-06 09:04:32 [F_sleep std capped_nat s2806] ep 10000 heldout S1/free 0.7783 2512s concepts 60 tau 0.25
+10-06 09:05:20 [F_off std capped_nat s2806] ep 10000 heldout S1/free 0.7787 2593s concepts 46 tau 0.25
+10-06 09:05:23 [F_on std capped_nat s2807] ep 10000 heldout S1/free 0.7493 2517s concepts 18 tau 0.89
+10-06 09:05:49 [F_on std capped_nat s2806] ep 10000 heldout S1/free 0.7527 2599s concepts 122 tau 1.25
+10-06 09:06:00 [F_off std capped_nat s2807] ep 10000 heldout S1/free 0.7818 2572s concepts 123 tau 0.25
+10-06 09:06:32 [F_rest3 std capped_nat s2807] ep 10000 heldout S1/free 0.7775 2466s concepts 158 tau 0.25
+10-06 09:06:42 [F_sleep std capped_nat s2807] ep 10000 heldout S1/free 0.7685 2529s concepts 135 tau 0.25
+10-06 09:35:53 DONE F_off std s2804 4533s
+10-06 09:35:53 START F_off hard s2800 pid 15364
+10-06 09:36:17 DONE F_on std s2807 4370s
+10-06 09:36:17 START F_on hard s2800 pid 14360
+10-06 09:36:24 DONE F_on std s2805 4495s
+10-06 09:36:25 START F_sleep hard s2800 pid 5032
+10-06 09:36:39 [F_off hard capped_nat s2800] ep 0 heldout S1/free 0.6620 45s concepts 0 tau 2.00
+10-06 09:36:45 DONE F_rest3 std s2805 4502s
+10-06 09:36:46 START F_rest3 hard s2800 pid 15664
+10-06 09:37:01 [F_on hard capped_nat s2800] ep 0 heldout S1/free 0.6620 44s concepts 0 tau 2.00
+10-06 09:37:06 DONE F_on std s2806 4476s
+10-06 09:37:06 START F_off hard s2801 pid 19348
+10-06 09:37:10 [F_sleep hard capped_nat s2800] ep 0 heldout S1/free 0.6620 45s concepts 0 tau 2.00
+10-06 09:37:12 DONE F_sleep std s2804 4556s
+10-06 09:37:13 START F_on hard s2801 pid 17972
+10-06 09:37:20 DONE F_rest3 std s2806 4476s
+10-06 09:37:21 START F_sleep hard s2801 pid 21108
+10-06 09:37:21 DONE F_sleep std s2806 4481s
+10-06 09:37:22 START F_rest3 hard s2801 pid 19620
+10-06 09:37:30 [F_rest3 hard capped_nat s2800] ep 0 heldout S1/free 0.6620 44s concepts 0 tau 2.00
+10-06 09:37:43 DONE F_sleep std s2805 4572s
+10-06 09:37:44 START F_off hard s2802 pid 23896
+10-06 09:37:49 [F_off hard capped_nat s2801] ep 0 heldout S1/free 0.6707 43s concepts 0 tau 2.00
+10-06 09:37:56 [F_on hard capped_nat s2801] ep 0 heldout S1/free 0.6707 43s concepts 0 tau 2.00
+10-06 09:37:57 DONE F_rest3 std s2804 4596s
+10-06 09:37:57 START F_on hard s2802 pid 17204
+10-06 09:38:03 [F_sleep hard capped_nat s2801] ep 0 heldout S1/free 0.6707 42s concepts 0 tau 2.00
+10-06 09:38:04 [F_rest3 hard capped_nat s2801] ep 0 heldout S1/free 0.6707 42s concepts 0 tau 2.00
+10-06 09:38:09 DONE F_off std s2805 4605s
+10-06 09:38:09 START F_sleep hard s2802 pid 12296
+10-06 09:38:17 DONE F_on std s2804 4621s
+10-06 09:38:17 START F_rest3 hard s2802 pid 25964
+10-06 09:38:31 [F_off hard capped_nat s2802] ep 0 heldout S1/free 0.6711 47s concepts 0 tau 2.00
+10-06 09:38:41 [F_off hard capped_nat s2800] ep 1000 heldout S1/free 0.6668 167s concepts 0 tau 1.65
+10-06 09:38:44 [F_on hard capped_nat s2802] ep 0 heldout S1/free 0.6711 46s concepts 0 tau 2.00
+10-06 09:38:55 [F_sleep hard capped_nat s2802] ep 0 heldout S1/free 0.6711 46s concepts 0 tau 2.00
+10-06 09:39:03 [F_rest3 hard capped_nat s2802] ep 0 heldout S1/free 0.6711 45s concepts 0 tau 2.00
+10-06 09:39:03 [F_on hard capped_nat s2800] ep 1000 heldout S1/free 0.6669 166s concepts 0 tau 2.00
+10-06 09:39:14 [F_sleep hard capped_nat s2800] ep 1000 heldout S1/free 0.6668 169s concepts 0 tau 1.65
+10-06 09:39:24 DONE F_sleep std s2807 4490s
+10-06 09:39:24 START F_off hard s2803 pid 18576
+10-06 09:39:31 [F_rest3 hard capped_nat s2800] ep 1000 heldout S1/free 0.6668 166s concepts 0 tau 1.65
+10-06 09:39:39 DONE F_rest3 std s2807 4453s
+10-06 09:39:39 START F_on hard s2803 pid 19808
+10-06 09:39:42 DONE F_off std s2806 4655s
+10-06 09:39:43 START F_sleep hard s2803 pid 20660
+10-06 09:39:49 [F_off hard capped_nat s2801] ep 1000 heldout S1/free 0.6789 162s concepts 0 tau 1.65
+10-06 09:39:53 [F_on hard capped_nat s2801] ep 1000 heldout S1/free 0.6761 160s concepts 0 tau 2.00
+10-06 09:39:56 DONE F_off std s2807 4608s
+10-06 09:39:56 START F_rest3 hard s2803 pid 19608
+10-06 09:40:03 [F_sleep hard capped_nat s2801] ep 1000 heldout S1/free 0.6789 162s concepts 0 tau 1.65
+10-06 09:40:04 [F_rest3 hard capped_nat s2801] ep 1000 heldout S1/free 0.6789 162s concepts 0 tau 1.65
+10-06 09:40:06 [F_off hard capped_nat s2803] ep 0 heldout S1/free 0.6668 42s concepts 0 tau 2.00
+10-06 09:40:21 [F_on hard capped_nat s2803] ep 0 heldout S1/free 0.6668 41s concepts 0 tau 2.00
+10-06 09:40:24 [F_sleep hard capped_nat s2803] ep 0 heldout S1/free 0.6668 42s concepts 0 tau 2.00
+10-06 09:40:29 [F_off hard capped_nat s2802] ep 1000 heldout S1/free 0.6686 165s concepts 0 tau 1.65
+10-06 09:40:36 [F_off hard capped_nat s2800] ep 2000 heldout S1/free 0.6874 282s concepts 2 tau 1.30
+10-06 09:40:37 [F_rest3 hard capped_nat s2803] ep 0 heldout S1/free 0.6668 41s concepts 0 tau 2.00
+10-06 09:40:40 [F_on hard capped_nat s2802] ep 1000 heldout S1/free 0.6647 163s concepts 0 tau 2.00
+10-06 09:40:52 [F_sleep hard capped_nat s2802] ep 1000 heldout S1/free 0.6686 163s concepts 0 tau 1.65
+10-06 09:40:56 [F_on hard capped_nat s2800] ep 2000 heldout S1/free 0.6870 279s concepts 0 tau 1.76
+10-06 09:41:00 [F_rest3 hard capped_nat s2802] ep 1000 heldout S1/free 0.6686 163s concepts 0 tau 1.65
+10-06 09:41:07 [F_sleep hard capped_nat s2800] ep 2000 heldout S1/free 0.6874 282s concepts 2 tau 1.30
+10-06 09:41:25 [F_rest3 hard capped_nat s2800] ep 2000 heldout S1/free 0.6874 280s concepts 2 tau 1.30
+10-06 09:41:42 [F_off hard capped_nat s2801] ep 2000 heldout S1/free 0.6899 276s concepts 2 tau 1.30
+10-06 09:41:43 [F_on hard capped_nat s2801] ep 2000 heldout S1/free 0.6966 270s concepts 0 tau 1.76
+10-06 09:41:57 [F_sleep hard capped_nat s2801] ep 2000 heldout S1/free 0.6899 276s concepts 2 tau 1.30
+10-06 09:41:57 [F_rest3 hard capped_nat s2801] ep 2000 heldout S1/free 0.6899 275s concepts 2 tau 1.30
+10-06 09:42:03 [F_off hard capped_nat s2803] ep 1000 heldout S1/free 0.6660 159s concepts 0 tau 1.65
+10-06 09:42:13 [F_on hard capped_nat s2803] ep 1000 heldout S1/free 0.6711 154s concepts 0 tau 2.00
+10-06 09:42:21 [F_sleep hard capped_nat s2803] ep 1000 heldout S1/free 0.6660 158s concepts 0 tau 1.65
+10-06 09:42:24 [F_off hard capped_nat s2802] ep 2000 heldout S1/free 0.6932 281s concepts 3 tau 1.30
+10-06 09:42:33 [F_rest3 hard capped_nat s2803] ep 1000 heldout S1/free 0.6660 156s concepts 0 tau 1.65
+10-06 09:42:36 [F_on hard capped_nat s2802] ep 2000 heldout S1/free 0.6901 279s concepts 0 tau 1.76
+10-06 09:42:47 [F_sleep hard capped_nat s2802] ep 2000 heldout S1/free 0.6932 278s concepts 3 tau 1.30
+10-06 09:42:55 [F_rest3 hard capped_nat s2802] ep 2000 heldout S1/free 0.6932 278s concepts 3 tau 1.30
+10-06 09:43:54 [F_off hard capped_nat s2803] ep 2000 heldout S1/free 0.6894 270s concepts 3 tau 1.30
+10-06 09:44:06 [F_on hard capped_nat s2803] ep 2000 heldout S1/free 0.6980 267s concepts 1 tau 1.76
+10-06 09:44:13 [F_sleep hard capped_nat s2803] ep 2000 heldout S1/free 0.6894 270s concepts 3 tau 1.30
+10-06 09:44:22 [F_rest3 hard capped_nat s2803] ep 2000 heldout S1/free 0.6894 266s concepts 3 tau 1.30
+10-06 09:44:38 [F_off hard capped_nat s2800] ep 5000 heldout S1/free 0.6887 525s concepts 7 tau 0.25
+10-06 09:44:56 [F_on hard capped_nat s2800] ep 5000 heldout S1/free 0.6970 519s concepts 9 tau 1.20
+10-06 09:45:07 [F_sleep hard capped_nat s2800] ep 5000 heldout S1/free 0.6880 522s concepts 18 tau 0.25
+10-06 09:45:23 [F_rest3 hard capped_nat s2800] ep 5000 heldout S1/free 0.6872 518s concepts 12 tau 0.25
+10-06 09:45:40 [F_on hard capped_nat s2801] ep 5000 heldout S1/free 0.6948 507s concepts 18 tau 1.20
+10-06 09:45:50 [F_off hard capped_nat s2801] ep 5000 heldout S1/free 0.6905 523s concepts 16 tau 0.25
+10-06 09:45:54 [F_rest3 hard capped_nat s2801] ep 5000 heldout S1/free 0.6951 512s concepts 24 tau 0.25
+10-06 09:45:59 [F_sleep hard capped_nat s2801] ep 5000 heldout S1/free 0.6873 518s concepts 18 tau 0.25
+10-06 09:46:28 [F_off hard capped_nat s2802] ep 5000 heldout S1/free 0.6909 524s concepts 21 tau 0.25
+10-06 09:46:32 [F_on hard capped_nat s2802] ep 5000 heldout S1/free 0.6904 515s concepts 18 tau 1.20
+10-06 09:46:55 [F_rest3 hard capped_nat s2802] ep 5000 heldout S1/free 0.6964 517s concepts 28 tau 0.25
+10-06 09:46:56 [F_sleep hard capped_nat s2802] ep 5000 heldout S1/free 0.6926 527s concepts 35 tau 0.25
+10-06 09:47:59 [F_off hard capped_nat s2803] ep 5000 heldout S1/free 0.6836 515s concepts 10 tau 0.25
+10-06 09:48:03 [F_on hard capped_nat s2803] ep 5000 heldout S1/free 0.7004 504s concepts 19 tau 1.20
+10-06 09:48:14 [F_sleep hard capped_nat s2803] ep 5000 heldout S1/free 0.6944 511s concepts 8 tau 0.25
+10-06 09:48:20 [F_rest3 hard capped_nat s2803] ep 5000 heldout S1/free 0.6873 504s concepts 7 tau 0.25
+10-06 09:50:46 [F_on hard capped_nat s2800] ep 10000 heldout S1/free 0.7001 869s concepts 33 tau 0.81
+10-06 09:51:14 [F_off hard capped_nat s2800] ep 10000 heldout S1/free 0.7370 921s concepts 35 tau 0.25
+10-06 09:51:43 [F_on hard capped_nat s2801] ep 10000 heldout S1/free 0.6937 870s concepts 38 tau 1.25
+10-06 09:51:56 [F_sleep hard capped_nat s2800] ep 10000 heldout S1/free 0.7459 931s concepts 29 tau 0.25
+10-06 09:52:00 [F_rest3 hard capped_nat s2800] ep 10000 heldout S1/free 0.7461 915s concepts 22 tau 0.25
+10-06 09:52:20 [F_rest3 hard capped_nat s2801] ep 10000 heldout S1/free 0.7469 898s concepts 37 tau 0.25
+10-06 09:52:20 [F_on hard capped_nat s2802] ep 10000 heldout S1/free 0.6909 863s concepts 56 tau 0.89
+10-06 09:52:41 [F_off hard capped_nat s2801] ep 10000 heldout S1/free 0.7448 935s concepts 25 tau 0.25
+10-06 09:52:44 [F_sleep hard capped_nat s2801] ep 10000 heldout S1/free 0.7455 923s concepts 28 tau 0.25
+10-06 09:53:17 [F_off hard capped_nat s2802] ep 10000 heldout S1/free 0.7434 933s concepts 43 tau 0.25
+10-06 09:53:31 [F_rest3 hard capped_nat s2802] ep 10000 heldout S1/free 0.7498 913s concepts 32 tau 0.25
+10-06 09:53:39 [F_sleep hard capped_nat s2802] ep 10000 heldout S1/free 0.7274 930s concepts 55 tau 0.25
+10-06 09:54:00 [F_on hard capped_nat s2803] ep 10000 heldout S1/free 0.6978 860s concepts 67 tau 1.19
+10-06 09:54:52 [F_rest3 hard capped_nat s2803] ep 10000 heldout S1/free 0.7391 895s concepts 22 tau 0.25
+10-06 09:55:01 [F_off hard capped_nat s2803] ep 10000 heldout S1/free 0.7468 937s concepts 49 tau 0.25
+10-06 09:55:03 [F_sleep hard capped_nat s2803] ep 10000 heldout S1/free 0.7378 921s concepts 51 tau 0.25
+10-06 10:02:56 DONE F_on hard s2800 1599s
+10-06 10:02:57 START F_off hard s2804 pid 23728
+10-06 10:03:36 [F_off hard capped_nat s2804] ep 0 heldout S1/free 0.6735 39s concepts 0 tau 2.00
+10-06 10:04:14 DONE F_on hard s2801 1621s
+10-06 10:04:14 START F_on hard s2804 pid 23928
+10-06 10:04:33 DONE F_on hard s2802 1595s
+10-06 10:04:33 START F_sleep hard s2804 pid 24900
+10-06 10:04:54 [F_on hard capped_nat s2804] ep 0 heldout S1/free 0.6735 40s concepts 0 tau 2.00
+10-06 10:05:08 DONE F_off hard s2800 1754s
+10-06 10:05:08 START F_rest3 hard s2804 pid 20912
+10-06 10:05:12 [F_sleep hard capped_nat s2804] ep 0 heldout S1/free 0.6735 39s concepts 0 tau 2.00
+10-06 10:05:29 [F_off hard capped_nat s2804] ep 1000 heldout S1/free 0.6657 152s concepts 0 tau 1.65
+10-06 10:05:46 DONE F_sleep hard s2800 1761s
+10-06 10:05:47 START F_off hard s2805 pid 22748
+10-06 10:05:48 [F_rest3 hard capped_nat s2804] ep 0 heldout S1/free 0.6735 40s concepts 0 tau 2.00
+10-06 10:06:27 [F_off hard capped_nat s2805] ep 0 heldout S1/free 0.6701 41s concepts 0 tau 2.00
+10-06 10:06:38 DONE F_rest3 hard s2801 1756s
+10-06 10:06:38 START F_on hard s2805 pid 24628
+10-06 10:06:38 DONE F_off hard s2801 1772s
+10-06 10:06:39 START F_sleep hard s2805 pid 20812
+10-06 10:06:39 DONE F_rest3 hard s2800 1794s
+10-06 10:06:40 DONE F_sleep hard s2801 1759s
+10-06 10:06:40 START F_rest3 hard s2805 pid 10164
+10-06 10:06:40 START F_off hard s2806 pid 2960
+10-06 10:06:42 DONE F_on hard s2803 1623s
+10-06 10:06:43 START F_on hard s2806 pid 19592
+10-06 10:06:48 [F_on hard capped_nat s2804] ep 1000 heldout S1/free 0.6631 154s concepts 0 tau 2.00
+10-06 10:07:08 [F_sleep hard capped_nat s2804] ep 1000 heldout S1/free 0.6657 155s concepts 0 tau 1.65
+10-06 10:07:20 [F_on hard capped_nat s2805] ep 0 heldout S1/free 0.6701 41s concepts 0 tau 2.00
+10-06 10:07:20 [F_sleep hard capped_nat s2805] ep 0 heldout S1/free 0.6701 41s concepts 0 tau 2.00
+10-06 10:07:21 [F_rest3 hard capped_nat s2805] ep 0 heldout S1/free 0.6701 41s concepts 0 tau 2.00
+10-06 10:07:23 DONE F_off hard s2802 1779s
+10-06 10:07:23 [F_off hard capped_nat s2804] ep 2000 heldout S1/free 0.6979 267s concepts 3 tau 1.30
+10-06 10:07:23 START F_sleep hard s2806 pid 2772
+10-06 10:07:24 [F_off hard capped_nat s2806] ep 0 heldout S1/free 0.6667 43s concepts 0 tau 2.00
+10-06 10:07:26 [F_on hard capped_nat s2806] ep 0 heldout S1/free 0.6667 43s concepts 0 tau 2.00
+10-06 10:07:43 [F_rest3 hard capped_nat s2804] ep 1000 heldout S1/free 0.6657 155s concepts 0 tau 1.65
+10-06 10:07:45 DONE F_sleep hard s2802 1775s
+10-06 10:07:45 START F_rest3 hard s2806 pid 18280
+10-06 10:08:06 [F_sleep hard capped_nat s2806] ep 0 heldout S1/free 0.6667 42s concepts 0 tau 2.00
+10-06 10:08:12 DONE F_rest3 hard s2802 1795s
+10-06 10:08:13 START F_off hard s2807 pid 20860
+10-06 10:08:23 [F_off hard capped_nat s2805] ep 1000 heldout S1/free 0.6684 157s concepts 0 tau 1.65
+10-06 10:08:26 [F_rest3 hard capped_nat s2806] ep 0 heldout S1/free 0.6667 41s concepts 0 tau 2.00
+10-06 10:08:43 [F_on hard capped_nat s2804] ep 2000 heldout S1/free 0.6933 269s concepts 1 tau 1.76
+10-06 10:08:56 DONE F_sleep hard s2803 1753s
+10-06 10:08:56 [F_off hard capped_nat s2807] ep 0 heldout S1/free 0.6605 44s concepts 0 tau 2.00
+10-06 10:08:56 START F_on hard s2807 pid 16308
+10-06 10:09:01 DONE F_off hard s2803 1777s
+10-06 10:09:02 START F_sleep hard s2807 pid 20708
+10-06 10:09:02 [F_sleep hard capped_nat s2804] ep 2000 heldout S1/free 0.6979 268s concepts 3 tau 1.30
+10-06 10:09:13 [F_on hard capped_nat s2805] ep 1000 heldout S1/free 0.6693 155s concepts 0 tau 2.00
+10-06 10:09:15 [F_sleep hard capped_nat s2805] ep 1000 heldout S1/free 0.6684 156s concepts 0 tau 1.65
+10-06 10:09:18 [F_rest3 hard capped_nat s2805] ep 1000 heldout S1/free 0.6684 158s concepts 0 tau 1.65
+10-06 10:09:22 [F_off hard capped_nat s2806] ep 1000 heldout S1/free 0.6858 162s concepts 0 tau 1.65
+10-06 10:09:22 [F_on hard capped_nat s2806] ep 1000 heldout S1/free 0.6748 160s concepts 0 tau 2.00
+10-06 10:09:27 DONE F_rest3 hard s2803 1771s
+10-06 10:09:28 START F_rest3 hard s2807 pid 316
+10-06 10:09:38 [F_rest3 hard capped_nat s2804] ep 2000 heldout S1/free 0.6979 270s concepts 3 tau 1.30
+10-06 10:09:40 [F_on hard capped_nat s2807] ep 0 heldout S1/free 0.6605 43s concepts 0 tau 2.00
+10-06 10:09:45 [F_sleep hard capped_nat s2807] ep 0 heldout S1/free 0.6605 43s concepts 0 tau 2.00
+10-06 10:10:04 [F_sleep hard capped_nat s2806] ep 1000 heldout S1/free 0.6858 160s concepts 0 tau 1.65
+10-06 10:10:11 [F_rest3 hard capped_nat s2807] ep 0 heldout S1/free 0.6605 43s concepts 0 tau 2.00
+10-06 10:10:18 [F_off hard capped_nat s2805] ep 2000 heldout S1/free 0.6894 272s concepts 2 tau 1.30
+10-06 10:10:24 [F_rest3 hard capped_nat s2806] ep 1000 heldout S1/free 0.6858 158s concepts 0 tau 1.65
+10-06 10:10:50 [F_off hard capped_nat s2807] ep 1000 heldout S1/free 0.6715 158s concepts 0 tau 1.65
+10-06 10:11:04 [F_on hard capped_nat s2805] ep 2000 heldout S1/free 0.6934 266s concepts 1 tau 1.76
+10-06 10:11:11 [F_sleep hard capped_nat s2805] ep 2000 heldout S1/free 0.6894 272s concepts 2 tau 1.30
+10-06 10:11:12 [F_rest3 hard capped_nat s2805] ep 2000 heldout S1/free 0.6894 272s concepts 2 tau 1.30
+10-06 10:11:15 [F_off hard capped_nat s2806] ep 2000 heldout S1/free 0.6905 274s concepts 3 tau 1.30
+10-06 10:11:16 [F_on hard capped_nat s2806] ep 2000 heldout S1/free 0.6922 273s concepts 0 tau 1.76
+10-06 10:11:25 [F_off hard capped_nat s2804] ep 5000 heldout S1/free 0.6935 509s concepts 21 tau 0.25
+10-06 10:11:34 [F_on hard capped_nat s2807] ep 1000 heldout S1/free 0.6677 158s concepts 0 tau 2.00
+10-06 10:11:41 [F_sleep hard capped_nat s2807] ep 1000 heldout S1/free 0.6715 159s concepts 0 tau 1.65
+10-06 10:11:55 [F_sleep hard capped_nat s2806] ep 2000 heldout S1/free 0.6905 272s concepts 3 tau 1.30
+10-06 10:12:04 [F_rest3 hard capped_nat s2807] ep 1000 heldout S1/free 0.6715 156s concepts 0 tau 1.65
+10-06 10:12:16 [F_rest3 hard capped_nat s2806] ep 2000 heldout S1/free 0.6905 270s concepts 3 tau 1.30
+10-06 10:12:42 [F_off hard capped_nat s2807] ep 2000 heldout S1/free 0.6946 269s concepts 2 tau 1.30
+10-06 10:12:46 [F_on hard capped_nat s2804] ep 5000 heldout S1/free 0.6973 511s concepts 28 tau 1.20
+10-06 10:13:02 [F_sleep hard capped_nat s2804] ep 5000 heldout S1/free 0.7000 508s concepts 26 tau 0.25
+10-06 10:13:28 [F_on hard capped_nat s2807] ep 2000 heldout S1/free 0.6954 271s concepts 2 tau 1.76
+10-06 10:13:30 [F_sleep hard capped_nat s2807] ep 2000 heldout S1/free 0.6946 268s concepts 2 tau 1.30
+10-06 10:13:34 [F_rest3 hard capped_nat s2804] ep 5000 heldout S1/free 0.6897 506s concepts 22 tau 0.25
+10-06 10:13:54 [F_rest3 hard capped_nat s2807] ep 2000 heldout S1/free 0.6946 266s concepts 2 tau 1.30
+10-06 10:14:17 [F_off hard capped_nat s2805] ep 5000 heldout S1/free 0.6845 510s concepts 4 tau 0.25
+10-06 10:15:00 [F_on hard capped_nat s2805] ep 5000 heldout S1/free 0.6926 501s concepts 24 tau 1.20
+10-06 10:15:06 [F_rest3 hard capped_nat s2805] ep 5000 heldout S1/free 0.6832 506s concepts 5 tau 0.25
+10-06 10:15:13 [F_sleep hard capped_nat s2805] ep 5000 heldout S1/free 0.6843 514s concepts 19 tau 0.25
+10-06 10:15:14 [F_off hard capped_nat s2806] ep 5000 heldout S1/free 0.6875 514s concepts 22 tau 0.25
+10-06 10:15:15 [F_on hard capped_nat s2806] ep 5000 heldout S1/free 0.6935 513s concepts 27 tau 1.20
+10-06 10:15:52 [F_sleep hard capped_nat s2806] ep 5000 heldout S1/free 0.7013 508s concepts 27 tau 0.25
+10-06 10:16:11 [F_rest3 hard capped_nat s2806] ep 5000 heldout S1/free 0.6865 506s concepts 26 tau 0.25
+10-06 10:16:44 [F_off hard capped_nat s2807] ep 5000 heldout S1/free 0.6914 511s concepts 19 tau 0.25
+10-06 10:17:23 [F_on hard capped_nat s2807] ep 5000 heldout S1/free 0.6934 506s concepts 14 tau 1.20
+10-06 10:17:25 [F_sleep hard capped_nat s2807] ep 5000 heldout S1/free 0.6908 504s concepts 15 tau 0.25
+10-06 10:17:49 [F_rest3 hard capped_nat s2807] ep 5000 heldout S1/free 0.6874 501s concepts 19 tau 0.25
+10-06 10:18:01 [F_off hard capped_nat s2804] ep 10000 heldout S1/free 0.7413 904s concepts 52 tau 0.25
+10-06 10:18:52 [F_on hard capped_nat s2804] ep 10000 heldout S1/free 0.6920 878s concepts 54 tau 1.37
+10-06 10:19:50 [F_sleep hard capped_nat s2804] ep 10000 heldout S1/free 0.7462 917s concepts 62 tau 0.25
+10-06 10:20:11 [F_rest3 hard capped_nat s2804] ep 10000 heldout S1/free 0.7536 903s concepts 84 tau 0.25
+10-06 10:20:48 [F_on hard capped_nat s2805] ep 10000 heldout S1/free 0.6959 850s concepts 41 tau 0.98
+10-06 10:20:50 [F_off hard capped_nat s2805] ep 10000 heldout S1/free 0.7491 903s concepts 24 tau 0.25
+10-06 10:21:23 [F_on hard capped_nat s2806] ep 10000 heldout S1/free 0.6946 880s concepts 38 tau 1.37
+10-06 10:21:27 [F_rest3 hard capped_nat s2805] ep 10000 heldout S1/free 0.7557 887s concepts 24 tau 0.25
+10-06 10:21:39 [F_sleep hard capped_nat s2805] ep 10000 heldout S1/free 0.7137 900s concepts 35 tau 0.25
+10-06 10:21:47 [F_off hard capped_nat s2806] ep 10000 heldout S1/free 0.7332 907s concepts 55 tau 0.25
+10-06 10:22:30 [F_sleep hard capped_nat s2806] ep 10000 heldout S1/free 0.7299 906s concepts 25 tau 0.25
+10-06 10:22:41 [F_rest3 hard capped_nat s2806] ep 10000 heldout S1/free 0.7546 895s concepts 72 tau 0.25
+10-06 10:23:08 [F_off hard capped_nat s2807] ep 10000 heldout S1/free 0.7222 895s concepts 44 tau 0.25
+10-06 10:23:34 [F_on hard capped_nat s2807] ep 10000 heldout S1/free 0.6966 877s concepts 23 tau 1.37
+10-06 10:24:01 [F_sleep hard capped_nat s2807] ep 10000 heldout S1/free 0.7339 899s concepts 47 tau 0.25
+10-06 10:24:22 [F_rest3 hard capped_nat s2807] ep 10000 heldout S1/free 0.7479 894s concepts 44 tau 0.25
+10-06 10:31:43 DONE F_off hard s2804 1726s
+10-06 10:32:03 DONE F_on hard s2804 1669s
+10-06 10:32:40 DONE F_on hard s2805 1562s
+10-06 10:33:28 DONE F_sleep hard s2804 1735s
+10-06 10:33:48 DONE F_on hard s2806 1625s
+10-06 10:34:20 DONE F_off hard s2805 1713s
+10-06 10:34:26 DONE F_rest3 hard s2804 1758s
+10-06 10:34:52 DONE F_sleep hard s2805 1693s
+10-06 10:34:53 DONE F_off hard s2806 1693s
+10-06 10:34:55 DONE F_on hard s2807 1558s
+10-06 10:35:02 DONE F_rest3 hard s2805 1702s
+10-06 10:35:09 DONE F_sleep hard s2806 1666s
+10-06 10:35:37 DONE F_off hard s2807 1644s
+10-06 10:35:51 DONE F_rest3 hard s2806 1686s
+10-06 10:36:08 DONE F_sleep hard s2807 1626s
+10-06 10:36:41 DONE F_rest3 hard s2807 1633s

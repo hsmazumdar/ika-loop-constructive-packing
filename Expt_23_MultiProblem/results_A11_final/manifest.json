@@ -1,0 +1,38 @@
+[
+ {
+  "machine": "i9Win10",
+  "node": "i9Win10",
+  "python": "3.12.4",
+  "numpy": "2.0.0",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 20,
+  "amendment": "A11-final",
+  "configs_sha256": "b776de1b712119f46fa326b4cc8b20e819595c43877400467734aa24eb104def",
+  "run_final_sha256": "9826ec544c2db22d",
+  "seeds": [
+   2600,
+   2601,
+   2602,
+   2603,
+   2604,
+   2605,
+   2606,
+   2607
+  ],
+  "arms": [
+   "F_cal",
+   "F_off_tuned",
+   "F_on",
+   "F_off",
+   "N"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "cal_idx": 5,
+  "off_idx": 0,
+  "started": "2026-10-05 16:21:21",
+  "cmd": "src\\run_final.py run --out results_A11_final --machine i9Win10 --seeds 2600-2607 --nw 16 --cal-idx 5 --off-idx 0",
+  "main_pid": 5552
+ }
+]

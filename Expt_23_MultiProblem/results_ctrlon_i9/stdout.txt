@@ -1,0 +1,18 @@
+16 streams to run of 16; nw=16
+Fon hard 2402 done
+Fon hard 2400 done
+Fon hard 2404 done
+Fon hard 2405 done
+Fon hard 2403 done
+Fon hard 2407 done
+Fon hard 2401 done
+Fon hard 2406 done
+Fon std 2405 done
+Fon std 2400 done
+Fon std 2401 done
+Fon std 2402 done
+Fon std 2404 done
+Fon std 2403 done
+Fon std 2407 done
+Fon std 2406 done
+finished

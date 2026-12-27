@@ -1,0 +1,79 @@
+{
+    "amendment":  "A12 (Experiment R): one-knob decomposition of F_rest",
+    "machine":  "i9Win10",
+    "design_stamp_ist":  "2026-10-06 06:50",
+    "launch_time_ist":  "2026-10-06 06:50:14",
+    "launcher_powershell_pid":  13744,
+    "main_python_pid":  18784,
+    "worker_pids_initial":  [
+                                24572,
+                                3432,
+                                26392,
+                                11480,
+                                6460,
+                                20108,
+                                1372,
+                                6164,
+                                11956,
+                                18844,
+                                7356,
+                                11832,
+                                6772,
+                                7508,
+                                14716,
+                                9316
+                            ],
+    "priority":  "BelowNormal",
+    "workers":  16,
+    "maxtasksperchild":  1,
+    "arms":  [
+                 "F_off",
+                 "F_on",
+                 "F_sleep",
+                 "F_rest3"
+             ],
+    "variants":  [
+                     "std",
+                     "hard"
+                 ],
+    "seeds":  "2800-2807",
+    "n_streams":  64,
+    "n_ep":  20000,
+    "cond":  "capped_nat",
+    "defaults_used":  {
+                          "A12-O1":  "fractions 1/2 (C_sleep midpoint) and 1/4 (C_rest3 quarter-point)",
+                          "A12-O2":  "dual eval; fresh 1000-1049 confirmatory, old 0-49 sensitivity",
+                          "A12-O3":  "full per-block mean sleep_every trajectory (no step)",
+                          "A12-O4":  "no F_rest replication arm; 64 streams",
+                          "A12-O5":  "trajectory source A10 F_on seeds 2500-2507 (i9) -\u003e replay_tables_a10on2500.json",
+                          "A12-O6":  "no lr-only/dream-only/stm-only arms (A12b reserved)",
+                          "A12-O7":  "i9 only"
+                      },
+    "replay_table":  "replay_tables_a10on2500.json",
+    "tests":  {
+                  "existing_34":  "34 passed",
+                  "a10":  "6/6 passed",
+                  "a11":  "9/9 passed",
+                  "a12":  "13/13 passed",
+                  "analyze_a12_selftest":  "ALL OK (CONFIRMED, REFUTED, MIXED/INCONCLUSIVE, PARTIALLY CONFIRMED scenarios + partial refusal)"
+              },
+    "expected_wall":  "about 3.4-3.8 h (A10 64 streams 3h18m single eval; dual eval +~7%/std stream in A11)",
+    "expected_finish_ist":  "about 10:15-10:40 on 2026-10-06",
+    "resume_command":  "powershell -NoProfile -ExecutionPolicy Bypass -File F:\\PaperSubmissions2026\\Assembly_Skill_Learning\\Expt_23_MultiProblem\\scripts\\run_a12_i9.ps1",
+    "sha256":  {
+                   "replay_tables_main2300.json":  "f49178fe96c91db9bd536f20f33d5c4c84169e98ad7b33ce2d11587c3a227f7c",
+                   "DESIGN_pre_A12.md":  "4581720445f37dddd623ad25c4e911d22e752704f57c3bb6071fac5b0561cb6c",
+                   "src/learner_full.py":  "5207bae64e6c4446d59ee29b09f2efdb8847399ae86c88b992246c7fee72cdc2",
+                   "replay_tables_a10on2500.json":  "e55101ddaf87c5b8f3caef6be17f2fb71d59720759002599e21c682294b30738",
+                   "src/make_replay_tables_a12.py":  "32fa6fea0ed38025d059802304e67f6daa4ea9a7da22214be954310387a92ba3",
+                   "src/run_e_streams.py":  "2ef06b90126a53dd5076c5843aaf42a9dd60adec8e2eb66ec0c54beb801ddd0e",
+                   "src/meta.py":  "645adfbc92688901478cd3b30af02fb2683da630c1a380277fccd4666d68799a",
+                   "src/analyze_a12.py":  "c098beaaa0a125e88dce25ea17ff2590ba19b2e4ac3a64de82ea60670dab5819",
+                   "src/run_final.py":  "9826ec544c2db22dbe1e63c85bdb9682304b001040bfc7988afd7d965422bd0b",
+                   "scripts/run_a12_i9.ps1":  "55b627e212f620a2605a71a24e0a1f43a5781cb4a84760c2ea449b070c011507",
+                   "tests/test_a12.py":  "da7b6b45b0d83e0c675e7a8b3269be0d2e184fba83425133c57083bcf32f9446",
+                   "DESIGN.md":  "bdbdbf3e24816b5c017885f7573d2c033c8dd475400f01a6b3699671a67b1fb2",
+                   "src/run_a12.py":  "e940f252fa9f708ca8febc7a58b2a1ce4a3355d189084ad243a9b93a43c4168e",
+                   "src/run_mech.py":  "1e7d5235a1e56e9f5f8b040c30191629eff12ed05d4cd0866e1b40ea9348c1dc"
+               }
+}

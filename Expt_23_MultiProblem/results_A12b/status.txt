@@ -1,0 +1,2 @@
+2026-10-06 18:06:36 IST: 80/80 streams done
+F_off/std 8/8  F_off/hard 8/8  F_on/std 8/8  F_on/hard 8/8  F_expl/std 8/8  F_expl/hard 8/8  F_tau/std 8/8  F_tau/hard 8/8  F_eps/std 8/8  F_eps/hard 8/8
