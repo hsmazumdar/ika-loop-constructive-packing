@@ -1,0 +1,66 @@
+[
+ {
+  "machine": "VIVOBOOK",
+  "node": "Vivobook",
+  "python": "3.13.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 22,
+  "amendment": "A13",
+  "run_a13_sha256": "4173e4f3f9de48cc",
+  "seeds": [
+   3000,
+   3001,
+   3002,
+   3003,
+   3004,
+   3005,
+   3006,
+   3007
+  ],
+  "arms": [
+   "F_off",
+   "F_on",
+   "F_on_tau",
+   "F_on_expl"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "started": "2026-12-27 21:37:59",
+  "cmd": "src\\run_a13.py run --out results_A13 --machine VIVOBOOK --nw 16",
+  "main_pid": 12688
+ },
+ {
+  "machine": "VIVOBOOK",
+  "node": "Vivobook",
+  "python": "3.13.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 22,
+  "amendment": "A13",
+  "run_a13_sha256": "4173e4f3f9de48cc",
+  "seeds": [
+   3000,
+   3001,
+   3002,
+   3003,
+   3004,
+   3005,
+   3006,
+   3007
+  ],
+  "arms": [
+   "F_off",
+   "F_on",
+   "F_on_tau",
+   "F_on_expl"
+  ],
+  "nw": 16,
+  "n_ep": 20000,
+  "started": "2026-12-28 06:19:04",
+  "cmd": "src\\run_a13.py run --out results_A13 --machine VIVOBOOK --nw 16",
+  "main_pid": 18604
+ }
+]
